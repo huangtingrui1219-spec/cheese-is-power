@@ -1,0 +1,56 @@
+[
+  {
+    "id": "001",
+    "date": "2026-12-07",
+    "category": "自然",
+    "author": "果冻 Jelly",
+    "title": "蘑菇，只是露出地面的一小部分。",
+    "english": "Beneath the surface",
+    "short": "蘑菇的地下世界",
+    "summary": "森林里看见的那顶小伞，可能只是一个庞大生命体的繁殖结构。",
+    "body": [
+      "蘑菇不属于植物，而是真菌的子实体。许多能长出蘑菇的真菌，在土壤或木材里以细长的菌丝生长，菌丝交织形成菌丝体。",
+      "在适合的环境下，菌丝体可以形成子实体，产生并散播孢子。不同的真菌有不同的生存方式：有些分解枯木，有些则与植物形成互利关系。",
+      "所以，看到蘑菇时，我们其实只是窥见了真菌生活的一部分。图中的菌丝网络是结构示意，并非实际比例。"
+    ],
+    "source": "U.S. Fish & Wildlife Service · Freaky, Funky Fungi",
+    "url": "https://www.fws.gov/story/2022-10/freaky-funky-fungi",
+    "art": "mushroom"
+  },
+  {
+    "id": "002",
+    "date": "2026-12-07",
+    "category": "物理",
+    "author": "果冻 Jelly",
+    "title": "天空为什么是蓝色的？",
+    "english": "A little more blue",
+    "short": "天空的蓝从哪里来",
+    "summary": "阳光不是单一颜色，空气分子改变了我们看见光的方式。",
+    "body": [
+      "太阳光包含多种波长的可见光。光进入地球大气层后，会受到空气分子的散射。较短波长的蓝光比红光更容易被散射，来自天空不同方向的散射光使白天的天空看起来偏蓝。",
+      "日落时，阳光在大气中走过更长的路径，许多较短波长的光已经被散射到其他方向，直接到达我们眼睛的光便更偏红橙色。",
+      "因此，同一片天空的颜色可以随太阳的位置而改变。图中光路为简化示意。"
+    ],
+    "source": "NASA Space Place · Why Is the Sky Blue?",
+    "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+    "art": "sky"
+  },
+  {
+    "id": "003",
+    "date": "2026-12-07",
+    "category": "海洋",
+    "author": "果冻 Jelly",
+    "title": "章鱼拥有三颗心脏。",
+    "english": "Three hearts, one creature",
+    "short": "章鱼的三颗心脏",
+    "summary": "两颗心脏为鳃工作，另一颗负责把含氧血液送往全身。",
+    "body": [
+      "章鱼的循环系统有三颗心脏。其中两颗鳃心脏把血液泵向鳃，血液在那里获取氧气。第三颗是体心脏，负责将含氧血液输送到身体其他部分。",
+      "章鱼的血液含有以铜为基础的血蓝蛋白，在含氧状态下呈蓝色。它与人类血液使用的含铁血红蛋白不同。",
+      "三颗心脏并不意味着三套独立的循环系统，它们共同参与同一个循环过程。图为功能示意，不代表真实解剖形态。"
+    ],
+    "source": "Smithsonian Ocean · Cephalopods",
+    "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+    "art": "ocean"
+  }
+]
