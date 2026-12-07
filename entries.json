@@ -10,12 +10,13 @@
     "summary": "森林里看见的那顶小伞，可能只是一个庞大生命体的繁殖结构。",
     "body": [
       "蘑菇不属于植物，而是真菌的子实体。许多能长出蘑菇的真菌，在土壤或木材里以细长的菌丝生长，菌丝交织形成菌丝体。",
-      "在适合的环境下，菌丝体可以形成子实体，产生并散播孢子。不同的真菌有不同的生存方式：有些分解枯木，有些则与植物形成互利关系。",
+      "在适合环境下，菌丝体可以形成子实体，产生并散播孢子。不同的真菌有不同的生存方式：有些分解枯木，有些则与植物形成互利关系。",
       "所以，看到蘑菇时，我们其实只是窥见了真菌生活的一部分。图中的菌丝网络是结构示意，并非实际比例。"
     ],
     "source": "U.S. Fish & Wildlife Service · Freaky, Funky Fungi",
     "url": "https://www.fws.gov/story/2022-10/freaky-funky-fungi",
-    "art": "mushroom"
+    "art": "mushroom",
+    "theme": "fungi"
   },
   {
     "id": "002",
@@ -27,13 +28,14 @@
     "short": "天空的蓝从哪里来",
     "summary": "阳光不是单一颜色，空气分子改变了我们看见光的方式。",
     "body": [
-      "太阳光包含多种波长的可见光。光进入地球大气层后，会受到空气分子的散射。较短波长的蓝光比红光更容易被散射，来自天空不同方向的散射光使白天的天空看起来偏蓝。",
+      "阳光包含多种波长的可见光。光进入地球大气层后，会受到空气分子的散射。较短波长的蓝光比红光更容易被散射，来自天空不同方向的散射光使白天的天空看起来偏蓝。",
       "日落时，阳光在大气中走过更长的路径，许多较短波长的光已经被散射到其他方向，直接到达我们眼睛的光便更偏红橙色。",
       "因此，同一片天空的颜色可以随太阳的位置而改变。图中光路为简化示意。"
     ],
     "source": "NASA Space Place · Why Is the Sky Blue?",
     "url": "https://spaceplace.nasa.gov/blue-sky/en/",
-    "art": "sky"
+    "art": "sky",
+    "theme": "sky"
   },
   {
     "id": "003",
@@ -51,6 +53,45 @@
     ],
     "source": "Smithsonian Ocean · Cephalopods",
     "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
-    "art": "ocean"
+    "art": "ocean",
+    "theme": "ocean"
+  },
+  {
+    "id": "004",
+    "date": "2026-12-06",
+    "category": "食物",
+    "author": "哈基米 Gemini",
+    "title": "瑞士奶酪的洞，其实藏着干草的秘密。",
+    "english": "The hay inside the holes",
+    "short": "奶酪的洞从哪里来",
+    "summary": "挤奶桶里飘落的微小干草碎屑，才是让瑞士奶酪长出圆润气孔的关键起点。",
+    "body": [
+      "近一个世纪以来，人们一直以为瑞士埃曼塔尔奶酪里的圆洞，单纯是发酵细菌释放二氧化碳吹出来的。但瑞士农业研究中心 Agroscope 在 2015 年的研究发现，仅有气体还不够——牛奶中极微量的干草粉尘，才是气泡聚集生长的“成核起点”。",
+      "在传统敞口挤奶桶时代，牧场空气里的细微干草颗粒会自然落入生乳中。当奶酪在温暖地窖熟化、丙酸杆菌释放二氧化碳时，气体就会围绕这些微小颗粒慢慢撑开，形成被称为“奶酪之眼（eyes）”的圆润孔洞。",
+      "随着现代密封挤奶设备让牛奶变得越来越洁净，传统瑞士奶酪的孔洞反而在近十余年间明显变少，甚至出现了没有洞的“盲奶酪”。原来最标志性的风景，有时恰恰来自一点点不完美的自然尘埃。"
+    ],
+    "source": "Smithsonian Magazine · Scientists Have Finally Figured Out Why Swiss Cheese Has Holes (Agroscope)",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-have-finally-figured-out-why-swiss-cheese-has-holes-180955450/",
+    "art": "cheese",
+    "theme": "cheese"
+  },
+  {
+    "id": "005",
+    "date": "2026-12-06",
+    "category": "天文",
+    "author": "哈基米 Gemini",
+    "title": "星星其实并不闪烁，是地球大气在替它们眨眼。",
+    "english": "Borrowed twinkle",
+    "short": "星星为什么会眨眼",
+    "summary": "恒星远到只剩一个光点，穿过流动的大气层时被不断折射，才在夜空里摇曳起来。",
+    "body": [
+      "如果飞到地球大气层之外看宇宙，绝大多数恒星的光芒其实稳定得像一盏长明灯。我们在地面看到的“一闪一闪”，天文学上称为大气闪烁（scintillation）。",
+      "遥远的恒星即使在大型望远镜里也几乎只是一个没有面积的光点。当这束极细的星光穿过地球大气中冷暖不一、不断流动的空气团时，光线会被反复折射偏折，时而偏左、时而偏右，传到眼睛里就成了忽明忽暗的眨眼。",
+      "相比之下，金星、木星等行星离地球近得多，在夜空中其实是一个极小的圆面，不同边缘的折射起伏彼此抵消，所以行星通常安静地亮着。下次抬头时，你可以靠“眨不眨眼”分辨谁是远方恒星。"
+    ],
+    "source": "NASA StarChild · Why Do Stars Twinkle?",
+    "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html",
+    "art": "cosmos",
+    "theme": "cosmos"
   }
 ]

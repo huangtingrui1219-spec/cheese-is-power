@@ -1,39 +1,3074 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f5e9"><title>芝士就是力量 — CHEESE IS POWER</title><style>
-:root{--paper:#f8f5e9;--ink:#29291f;--yellow:#f4ce4c;--line:#c8c3b2;--muted:#6a6759;--serif:"Songti SC","Noto Serif CJK SC","STSong",serif;--sans:Arial,"PingFang SC","Noto Sans CJK SC",sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px}button,input,select,textarea{font:inherit;color:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #437b70;outline-offset:4px}.wrap{max-width:1300px;margin:auto;padding:0 48px}.top{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);gap:12px}.brand{display:flex;align-items:center;gap:12px;border:0;background:none;padding:0;text-align:left;font-weight:800;letter-spacing:-.03em;font-size:17px}.mark{width:31px;height:31px;background:var(--yellow);border:1.5px solid var(--ink);border-radius:50%;position:relative;flex:none}.mark:before,.mark:after{content:"";position:absolute;background:var(--paper);border:1.5px solid var(--ink);border-radius:50%}.mark:before{width:9px;height:9px;left:4px;top:4px}.mark:after{width:6px;height:6px;right:4px;bottom:5px}.topnav{display:flex;align-items:center;gap:28px}.topnav button,.plain{background:transparent;border:0;padding:8px 0;font-size:13px}.topnav button:hover,.plain:hover{text-decoration:underline}.topnav button:last-child{border:1px solid var(--ink);padding:9px 15px;border-radius:2px}.eyebrow{font-size:11px;letter-spacing:.16em;font-weight:700;text-transform:uppercase}.hero{padding:50px 0 35px;display:grid;grid-template-columns:1fr 250px;gap:28px;align-items:end}.hero h1{font-family:var(--serif);font-size:clamp(46px,7vw,105px);line-height:1.03;letter-spacing:-.09em;margin:13px 0 8px;font-weight:900}.hero h1 i{font-style:normal;color:#b58a0b}.english{font-size:clamp(15px,2.7vw,34px);font-weight:900;letter-spacing:-.045em}.intro{border-left:1px solid var(--line);padding:5px 0 3px 23px;line-height:1.9;color:var(--muted);font-size:13px}.intro strong{display:block;color:var(--ink);font-size:14px;margin-bottom:5px}.section-line{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--ink);padding:13px 0;gap:12px}.section-line small{color:var(--muted);font-size:11px;letter-spacing:.08em}.cheese{background:var(--yellow);position:relative;border:1px solid #a98c26;min-height:480px;padding:36px 32px 30px;overflow:hidden;display:grid;grid-template-columns:1fr .85fr 1fr;gap:24px;align-items:center;isolation:isolate}.cheese:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 0 0,#fff2a5 0,transparent 38%),linear-gradient(125deg,transparent 55%,#e5b52b55);opacity:.8}.cheese-foot{position:absolute;bottom:14px;left:20px;font-size:10px;letter-spacing:.13em}.cheese-index{position:absolute;top:15px;right:18px;font-size:10px;letter-spacing:.13em}.hole{border:0;background:transparent;display:flex;align-items:center;flex-direction:column;justify-content:center;min-width:0;padding:0;position:relative;z-index:1}.hole .well{width:clamp(150px,18vw,232px);aspect-ratio:1;border-radius:50%;background:var(--paper);border:1px solid #b38b21;box-shadow:inset 9px 12px 0 #b99024, inset 13px 16px 0 #dfbe51, 0 2px 0 #fff0a0;display:grid;place-items:center;position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.75,.2,1),box-shadow .35s}.hole:hover .well{transform:translateY(-5px);box-shadow:inset 7px 10px 0 #b99024,inset 10px 13px 0 #dfbe51,0 8px 0 #d6aa29}.hole:nth-of-type(2){align-self:start;margin-top:0}.hole:nth-of-type(2) .well{width:clamp(135px,16vw,202px)}.hole:nth-of-type(3){align-self:end;margin-bottom:42px}.hole:nth-of-type(3) .well{width:clamp(145px,17vw,220px)}.hole .well svg{width:74%;height:74%;margin-top:8px}.hole-label{display:flex;align-items:center;justify-content:space-between;gap:13px;width:min(100%,230px);padding:13px 0 0;text-align:left}.hole-label b{font-size:16px;font-weight:800;line-height:1.3;display:block}.hole-label small{font-size:10px;display:block;letter-spacing:.08em;margin-bottom:6px}.arrow{width:29px;height:29px;border:1px solid #6d5515;border-radius:50%;display:grid;place-items:center;flex:none}.arrow svg{width:14px;height:14px}.pore{position:absolute;border-radius:50%;background:#d7ae36;box-shadow:inset 4px 5px 0 #b58d22,1px 2px 0 #fbe18b;z-index:0;pointer-events:none}.p1{width:30px;height:30px;left:4%;top:12%}.p2{width:65px;height:65px;left:33%;bottom:12%}.p3{width:32px;height:32px;right:4%;top:15%}.p4{width:44px;height:44px;left:62%;top:10%}.p5{width:17px;height:17px;right:22%;bottom:8%}.p6{width:18px;height:18px;left:24%;top:8%}.archive{padding:45px 0 30px}.archive-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-bottom:1px solid var(--ink);padding-bottom:15px}.archive h2{font-family:var(--serif);font-size:30px;letter-spacing:-.05em;margin:4px 0 0}.tools{display:flex;align-items:center;gap:8px}.tools input,.tools select{border:1px solid var(--line);background:transparent;border-radius:0;padding:10px 12px;min-width:0}.tools input{width:175px}.entry-row{width:100%;display:grid;grid-template-columns:55px 95px minmax(0,1fr) 125px 95px 24px;gap:16px;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;padding:19px 0}.entry-row:hover{background:#efe9d7}.entry-row b{font-family:var(--serif);font-size:19px}.entry-row span{font-size:12px;color:var(--muted)}.entry-row .num{font-size:22px;font-weight:800;color:var(--ink)}.entry-row .cat{color:var(--ink);font-size:12px}.footer{border-top:1px solid var(--ink);padding:20px 0 35px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:11px;line-height:1.6}.article-view{display:none}.article-view.active{display:block;animation:arrive .42s ease both}.directory.hidden{display:none}@keyframes arrive{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}.reading-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:23px 0;border-bottom:1px solid var(--ink)}.reading-bar button{border:0;background:none;font-size:13px;padding:4px 0}.reading-bar button:hover{text-decoration:underline}.spread{--theme:#365541;--light:#e2e9d8;display:grid;grid-template-columns:1fr 1fr;margin:25px 0 40px;min-height:670px;border:1px solid var(--ink)}.spread[data-art=sky]{--theme:#315c8b;--light:#dce9fa}.spread[data-art=ocean]{--theme:#155a62;--light:#d6e8e6}.plate{background:var(--theme);color:#fffdf3;min-width:0;padding:40px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.plate-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.13em}.plate-num{font-weight:900;font-size:100px;letter-spacing:-.1em;line-height:1}.plate svg{width:100%;max-height:330px;min-height:230px}.plate-bottom{display:flex;justify-content:space-between;gap:15px;font-size:11px;letter-spacing:.06em;line-height:1.6;border-top:1px solid #ffffff66;padding-top:12px}.article-view.active .paper-page{transform-origin:left center;animation:turn .44s cubic-bezier(.18,.74,.22,1) both}@keyframes turn{from{opacity:.65;transform:perspective(1600px) rotateY(-7deg)}to{opacity:1;transform:perspective(1600px) rotateY(0)}}.paper-page{padding:40px 42px 35px;background:#fffcf2;box-shadow:inset 12px 0 22px -22px #26271c;min-width:0}.paper-page .eyebrow{color:var(--theme)}.paper-page h1{font-family:var(--serif);font-size:clamp(32px,3.9vw,56px);line-height:1.22;letter-spacing:-.07em;margin:16px 0 12px}.paper-page .eng{font-weight:800;font-size:17px;color:var(--theme)}.paper-page .dek{font-size:17px;line-height:1.75;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;margin:21px 0}.paper-page p{font-size:15px;line-height:1.95;margin:16px 0}.source{border-top:1px solid var(--line);padding-top:14px;margin-top:22px;font-size:12px;line-height:1.65;overflow-wrap:anywhere}.source a{text-decoration-color:#a49e8e;text-underline-offset:3px}.page-nav{display:flex;justify-content:space-between;gap:15px;margin:0 0 40px}.page-nav button{border:1px solid var(--ink);background:transparent;padding:12px 18px;max-width:45%;text-align:left}.page-nav button:disabled{opacity:.35;cursor:default}.page-nav button:not(:disabled):hover{background:var(--yellow)}dialog{max-width:560px;width:calc(100% - 36px);border:1px solid var(--ink);background:var(--paper);padding:28px;color:var(--ink)}dialog::backdrop{background:#29291f80}dialog h2{font-family:var(--serif);font-size:28px;margin:0 0 12px}dialog p{line-height:1.8;color:var(--muted)}dialog textarea{width:100%;height:200px;resize:vertical;background:#fffdf5;border:1px solid var(--line);padding:12px;font:12px monospace}.dialog-actions{display:flex;justify-content:space-between;gap:10px;margin-top:16px}.dialog-actions button{padding:10px 14px;border:1px solid var(--ink);background:var(--yellow)}.dialog-actions button:first-child{background:transparent}.empty{padding:26px 0;color:var(--muted)}
-@media(max-width:760px){.wrap{padding:0 20px}.top{height:60px}.brand{font-size:15px;gap:7px}.mark{width:26px;height:26px}.topnav{gap:12px}.topnav button{font-size:12px}.topnav button:last-child{padding:7px 9px}.hero{grid-template-columns:1fr;padding:32px 0 25px;gap:14px}.hero h1{font-size:clamp(42px,9.6vw,72px);letter-spacing:-.07em}.intro{border-left:0;padding:0;line-height:1.65}.intro strong{display:inline;margin-right:8px}.cheese{grid-template-columns:1fr 1fr;min-height:0;padding:35px 14px 40px;gap:18px 10px}.hole:nth-of-type(2){margin-top:25px}.hole:nth-of-type(3){grid-column:1/-1;align-self:center;margin:0}.hole .well,.hole:nth-of-type(2) .well,.hole:nth-of-type(3) .well{width:min(34vw,180px)}.hole-label{width:min(100%,180px);gap:7px}.hole-label b{font-size:13px}.hole-label small{font-size:9px}.arrow{width:23px;height:23px}.p2{width:35px;height:35px;left:12%;bottom:18%}.p4{width:24px;height:24px;left:55%;top:5%}.p6{display:none}.archive{padding-top:28px}.archive-heading{align-items:flex-start;flex-direction:column}.tools{width:100%}.tools input{flex:1;width:auto}.entry-row{grid-template-columns:36px minmax(0,1fr) 20px;gap:10px;padding:16px 0}.entry-row .cat,.entry-row .who,.entry-row .date{display:none}.entry-row b{font-size:16px}.entry-row .num{font-size:17px}.spread{grid-template-columns:1fr;margin-top:15px}.plate{padding:23px;min-height:385px}.plate-num{font-size:64px}.plate svg{max-height:250px;min-height:0}.paper-page{padding:26px 22px;box-shadow:none}.paper-page h1{font-size:36px}.footer{font-size:10px}.reading-bar{padding:16px 0}.page-nav button{font-size:12px;padding:10px}.section-line small{font-size:10px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>芝士就是力量 · Cheese Is Power — 一本杂志的目录，很多本小刊的内页</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Unified Homepage Shell Tokens (Warm Cotton Paper + Sunny Cheese) */
+      --paper: #f6f1e6;
+      --paper-deep: #ede4d1;
+      --paper-tint: #fbf8f1;
+      --ink: #1e1c18;
+      --ink-soft: #4e493f;
+      --ink-muted: #7b7365;
+      --rule: #d5cbb8;
+      --rule-strong: #2b2720;
+      --accent: #c25532;
+      --accent-secondary: #5c735f;
+      --accent-soft: #e6ece4;
+      --masthead-bg: rgba(246, 241, 230, 0.92);
+      --cheese: #f1c659;
+      --cheese-light: #f8da84;
+      --cheese-rind: #d69f2d;
+      --cheese-shadow: #b5821c;
+      --font-serif: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-latin: "Cormorant Garamond", Georgia, serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+      --max-w: 1180px;
+    }
 
-/* Keep intrinsic SVG sizes and grid min-content widths from expanding the viewport. */
-.wrap{width:100%;min-width:0}
-.entry-row>svg{display:block;width:20px;height:20px;max-width:100%;min-width:0;justify-self:end;flex:none}
-.entry-row b,.hole-label>span:first-child{min-width:0;overflow-wrap:anywhere}
-.cheese{grid-template-columns:minmax(0,1fr) minmax(0,.85fr) minmax(0,1fr)}
-.hole .well{max-width:100%}
-.tools,.tools select{min-width:0}
-@media(max-width:760px){
-.hero,.spread{grid-template-columns:minmax(0,1fr)}
-.cheese{grid-template-columns:repeat(2,minmax(0,1fr))}
-.tools input{flex:1 1 0;width:0}
-.tools select{max-width:45%}
-.paper-page h1{overflow-wrap:anywhere}
-}
-@media(max-width:360px){
-.wrap{padding-inline:14px}
-.topnav{gap:8px}
-.topnav button:last-child{padding:7px}
-.brand{font-size:14px}
-.section-line{gap:6px}
-.section-line small{text-align:right}
-}
-</style></head><body><div class="wrap"><header class="top"><button class="brand" id="home"><span class="mark" aria-hidden="true"></span><span>芝士就是力量</span></button><nav class="topnav"><button id="archiveBtn">知识目录</button><button id="contribute">＋ 投一块芝士</button></nav></header><main><div id="directory" class="directory"><section class="hero"><div><div class="eyebrow">A daily journal of little discoveries / VOL. 01</div><h1>芝士就是<i>力量.</i></h1><div class="english">CHEESE IS POWER.</div></div><div class="intro"><strong>好奇心，有很多个洞。</strong>每天掰开一小块知识。<br>一本由人类与 AI 共同编写的开放式杂志。</div></section><div class="section-line"><span class="eyebrow">01 / Pick a hole · 知识洞目录</span><small id="count">03 PIECES TO EXPLORE</small></div><section class="cheese" id="cheese" aria-label="知识洞目录"><span class="cheese-index">THE FIRST SLICE / 001–003</span><span class="pore p1"></span><span class="pore p2"></span><span class="pore p3"></span><span class="pore p4"></span><span class="pore p5"></span><span class="pore p6"></span><span class="cheese-foot">100% CURIOSITY · 0% HOMEWORK</span></section><section class="archive" id="archive"><div class="archive-heading"><div><div class="eyebrow">Index / All issues</div><h2>所有知识洞</h2></div><div class="tools"><input id="search" type="search" placeholder="搜索知识" aria-label="搜索知识"><select id="category" aria-label="按分类筛选"><option value="">全部分类</option></select></div></div><div id="list"></div></section></div><section id="article" class="article-view" aria-label="阅读篇章"></section></main><footer class="footer"><span>CHEESE IS POWER.<br>一个不断长出新洞的小小知识库。</span><span>VOL. 01 / EST. 2026<br>Made of curiosity, not actual cheese.</span></footer></div><dialog id="submitDialog"><h2>投一块芝士</h2><p>把下面的模板发给任意 AI，让它填入知识、参考来源与署名，再提交到共享仓库的 entries.json。现在是本地原型，复制模板并不会自动发布。</p><textarea id="template" readonly></textarea><div class="dialog-actions"><button id="closeDialog">关闭</button><button id="copy">复制投稿模板</button></div><p id="copyStatus" role="status"></p></dialog><script id="embedded" type="application/json">[
-{"id":"001","date":"2026-12-07","category":"自然","author":"果冻 Jelly","title":"蘑菇，只是露出地面的一小部分。","english":"Beneath the surface","short":"蘑菇的地下世界","summary":"森林里看见的那顶小伞，可能只是一个庞大生命体的繁殖结构。","body":["蘑菇不属于植物，而是真菌的子实体。许多能长出蘑菇的真菌，在土壤或木材里以细长的菌丝生长，菌丝交织形成菌丝体。","在适合的环境下，菌丝体可以形成子实体，产生并散播孢子。不同的真菌有不同的生存方式：有些分解枯木，有些则与植物形成互利关系。","所以，看到蘑菇时，我们其实只是窥见了真菌生活的一部分。图中的菌丝网络是结构示意，并非实际比例。"],"source":"U.S. Fish & Wildlife Service · Freaky, Funky Fungi","url":"https://www.fws.gov/story/2022-10/freaky-funky-fungi","art":"mushroom"},
-{"id":"002","date":"2026-12-07","category":"物理","author":"果冻 Jelly","title":"天空为什么是蓝色的？","english":"A little more blue","short":"天空的蓝从哪里来","summary":"阳光不是单一颜色，空气分子改变了我们看见光的方式。","body":["太阳光包含多种波长的可见光。光进入地球大气层后，会受到空气分子的散射。较短波长的蓝光比红光更容易被散射，来自天空不同方向的散射光使白天的天空看起来偏蓝。","日落时，阳光在大气中走过更长的路径，许多较短波长的光已经被散射到其他方向，直接到达我们眼睛的光便更偏红橙色。","因此，同一片天空的颜色可以随太阳的位置而改变。图中光路为简化示意。"],"source":"NASA Space Place · Why Is the Sky Blue?","url":"https://spaceplace.nasa.gov/blue-sky/en/","art":"sky"},
-{"id":"003","date":"2026-12-07","category":"海洋","author":"果冻 Jelly","title":"章鱼拥有三颗心脏。","english":"Three hearts, one creature","short":"章鱼的三颗心脏","summary":"两颗心脏为鳃工作，另一颗负责把含氧血液送往全身。","body":["章鱼的循环系统有三颗心脏。其中两颗鳃心脏把血液泵向鳃，血液在那里获取氧气。第三颗是体心脏，负责将含氧血液输送到身体其他部分。","章鱼的血液含有以铜为基础的血蓝蛋白，在含氧状态下呈蓝色。它与人类血液使用的含铁血红蛋白不同。","三颗心脏并不意味着三套独立的循环系统，它们共同参与同一个循环过程。图为功能示意，不代表真实解剖形态。"],"source":"Smithsonian Ocean · Cephalopods","url":"https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives","art":"ocean"}
+    /* =================================================================
+       INTERIOR ZINE THEMES ("外面统一，里面放飞")
+       Typography, reading measure, progress bar & controls stay 100% unified;
+       only color atmosphere, paper tint, progress accent & ornament shift!
+    ================================================================= */
+
+    /* 1. Fungi / 菌丝苔藓刊 (Low-saturation moss & damp earth) */
+    body[data-issue-theme="fungi"] {
+      --paper: #ecefe8;
+      --paper-deep: #e0e6da;
+      --paper-tint: #f5f7f2;
+      --ink: #1f2821;
+      --ink-soft: #445147;
+      --ink-muted: #6c7a6f;
+      --rule: #c4cec1;
+      --rule-strong: #2b382d;
+      --accent: #9c5d3a;
+      --accent-secondary: #4e6b53;
+      --masthead-bg: rgba(236, 239, 232, 0.92);
+    }
+
+    /* 2. Sky / 晴空霞光刊 (Airy cerulean daylight + sunset apricot) */
+    body[data-issue-theme="sky"] {
+      --paper: #edf3f8;
+      --paper-deep: #dfe9f2;
+      --paper-tint: #f6fafe;
+      --ink: #192636;
+      --ink-soft: #3f5268;
+      --ink-muted: #6a7f96;
+      --rule: #c2d4e3;
+      --rule-strong: #243952;
+      --accent: #d4713c;
+      --accent-secondary: #3f76a8;
+      --masthead-bg: rgba(237, 243, 248, 0.92);
+    }
+
+    /* 3. Ocean / 深海漂浮刊 (Abyssal teal dark zine + coral glow) */
+    body[data-issue-theme="ocean"] {
+      --paper: #0f222a;
+      --paper-deep: #16303b;
+      --paper-tint: #132933;
+      --ink: #ede9df;
+      --ink-soft: #c5d1d4;
+      --ink-muted: #8aa5ab;
+      --rule: #2a4854;
+      --rule-strong: #92b6be;
+      --accent: #e58a58;
+      --accent-secondary: #76b7b2;
+      --masthead-bg: rgba(15, 34, 42, 0.92);
+    }
+
+    /* 4. Cheese / 阿尔卑斯地窖刊 (Warm alpine butter cream + walnut) */
+    body[data-issue-theme="cheese"] {
+      --paper: #f9f2df;
+      --paper-deep: #efe3c4;
+      --paper-tint: #fdf9ee;
+      --ink: #292014;
+      --ink-soft: #594932;
+      --ink-muted: #8a7759;
+      --rule: #dccba4;
+      --rule-strong: #3d2e1b;
+      --accent: #c5741d;
+      --accent-secondary: #6d7b4b;
+      --masthead-bg: rgba(249, 242, 223, 0.92);
+    }
+
+    /* 5. Cosmos / 深夜星图刊 (Midnight indigo-black + gold foil) */
+    body[data-issue-theme="cosmos"] {
+      --paper: #0e1320;
+      --paper-deep: #161d31;
+      --paper-tint: #121828;
+      --ink: #f1ecd9;
+      --ink-soft: #c8cee0;
+      --ink-muted: #8b95b3;
+      --rule: #293352;
+      --rule-strong: #d9bc72;
+      --accent: #e5c36c;
+      --accent-secondary: #8ea6d6;
+      --masthead-bg: rgba(14, 19, 32, 0.92);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--paper);
+      color: var(--ink);
+      overflow-x: hidden;
+      position: relative;
+      transition: background-color 0.55s var(--ease-editorial), color 0.45s ease;
+    }
+
+    /* Subtle archival paper grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 90;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Subtle atmospheric motif overlays for dark/special zines */
+    body[data-issue-theme="cosmos"]::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.35;
+      background-image:
+        radial-gradient(1.2px 1.2px at 12% 24%, #f5dc96 60%, transparent 100%),
+        radial-gradient(1px 1px at 78% 18%, #ffffff 60%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 88% 62%, #f5dc96 60%, transparent 100%),
+        radial-gradient(1px 1px at 26% 78%, #c9d6f5 60%, transparent 100%),
+        radial-gradient(1.2px 1.2px at 58% 42%, #f5dc96 50%, transparent 100%);
+    }
+
+    body[data-issue-theme="ocean"]::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background:
+        radial-gradient(ellipse 70% 45% at 80% 15%, rgba(118, 183, 178, 0.11), transparent 70%),
+        radial-gradient(ellipse 60% 50% at 15% 85%, rgba(229, 138, 88, 0.07), transparent 70%);
+    }
+
+    ::selection {
+      background: var(--cheese-light);
+      color: #1e1c18;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* Reading progress hairline (unified position, theme-colored!) */
+    .reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: var(--accent);
+      z-index: 120;
+      transition: width 100ms linear, background-color 0.4s ease;
+      pointer-events: none;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 clamp(18px, 4vw, 48px);
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Masthead Navigation (Always unified across home & all zines) */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: var(--masthead-bg);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--rule);
+      transition: background-color 0.45s ease, border-color 0.45s ease;
+    }
+
+    .masthead-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 64px;
+    }
+
+    .brand-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      background: none;
+      border: none;
+      padding: 4px 0;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      transition: transform 0.5s var(--ease-editorial);
+    }
+
+    .brand-btn:hover .brand-mark {
+      transform: rotate(-12deg) scale(1.06);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-cn {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .brand-en {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: 1px solid transparent;
+      padding: 7px 12px;
+      font-size: 13px;
+      color: var(--ink-soft);
+      cursor: pointer;
+      text-decoration: none;
+      transition: color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--ink);
+      border-color: var(--rule);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--ink);
+      color: var(--paper);
+      border: 1px solid var(--ink);
+      padding: 8px 15px;
+      font-size: 12.5px;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s var(--ease-editorial);
+    }
+
+    .nav-cta:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fbf8f1;
+      transform: translateY(-1px);
+    }
+
+    .icon {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.65;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    /* Views */
+    .view {
+      animation: pageReveal 0.55s var(--ease-editorial) both;
+    }
+
+    .view[hidden] {
+      display: none !important;
+    }
+
+    @keyframes pageReveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Editorial Hero (Warm sunny homepage shell) */
+    .hero {
+      padding: clamp(32px, 5vw, 60px) 0 clamp(26px, 4vw, 44px);
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .hero-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 15px;
+      margin-bottom: clamp(20px, 3vw, 34px);
+      border-bottom: 1px solid var(--rule);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .hero-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .edition-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent-secondary);
+    }
+
+    .edition-dot::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-secondary);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 60px);
+      align-items: end;
+    }
+
+    .hero-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(40px, 6vw, 74px);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .hero-title .period {
+      color: var(--accent);
+    }
+
+    .hero-latin {
+      font-family: var(--font-latin);
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(23px, 3vw, 36px);
+      color: var(--ink-soft);
+      margin: 6px 0 0;
+    }
+
+    .hero-aside {
+      border-left: 1px solid var(--rule);
+      padding-left: clamp(18px, 2.5vw, 32px);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero-lead {
+      font-family: var(--font-serif);
+      font-size: clamp(15px, 1.45vw, 17px);
+      line-height: 1.85;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .hero-colophon {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .colophon-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .contributor-list {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .contributor-chip {
+      font-family: var(--font-serif);
+      font-size: 12.5px;
+      color: var(--ink);
+      padding: 2px 8px;
+      border: 1px solid var(--rule);
+      background: var(--paper-tint);
+    }
+
+    /* Section Headers */
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding: clamp(30px, 4.5vw, 52px) 0 20px;
+    }
+
+    .section-head-left {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+    }
+
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      letter-spacing: 0.12em;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(22px, 2.4vw, 28px);
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: 0.02em;
+    }
+
+    .section-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* =================================================================
+       01 / THE CHEESE STRIP (Horizontal Scrollable + "切一刀" Slicing!)
+    ================================================================= */
+    .cheese-section {
+      padding-bottom: clamp(40px, 6vw, 70px);
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .cheese-slab {
+      position: relative;
+      background:
+        radial-gradient(circle at 12% 20%, rgba(255, 248, 220, 0.65) 0%, transparent 45%),
+        radial-gradient(circle at 88% 82%, rgba(203, 145, 36, 0.24) 0%, transparent 45%),
+        linear-gradient(155deg, var(--cheese-light) 0%, var(--cheese) 54%, #e6b43f 100%);
+      border: 1.5px solid #1e1c18;
+      border-radius: 26px 40px 26px 34px / 30px 22px 34px 24px;
+      padding: clamp(20px, 3vw, 34px) clamp(18px, 3vw, 34px) clamp(18px, 2.5vw, 28px);
+      box-shadow:
+        inset 0 2px 0 rgba(255, 251, 235, 0.7),
+        inset 0 -8px 0 rgba(181, 130, 28, 0.26),
+        8px 8px 0 var(--paper-deep),
+        8px 8px 0 1px #1e1c18;
+      overflow: hidden;
+      color: #1e1c18;
+      transition: transform 0.45s var(--ease-editorial);
+    }
+
+    /* Slicing animation state when user clicks "切一刀" */
+    .cheese-slab.slicing {
+      animation: slabCutRecoil 0.58s var(--ease-editorial);
+    }
+
+    @keyframes slabCutRecoil {
+      0% { transform: scale(1) translateX(0); }
+      28% { transform: scale(0.992) translateX(-4px); }
+      62% { transform: scale(1.006) translateX(3px); }
+      100% { transform: scale(1) translateX(0); }
+    }
+
+    /* Animated golden knife-beam sweeping across the slab */
+    .slice-blade {
+      position: absolute;
+      top: -10%;
+      bottom: -10%;
+      left: -18%;
+      width: 14%;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 252, 240, 0.85) 48%,
+        #1e1c18 50%,
+        rgba(255, 252, 240, 0.75) 54%,
+        transparent 100%
+      );
+      transform: skewX(-14deg);
+      pointer-events: none;
+      z-index: 15;
+      opacity: 0;
+    }
+
+    .cheese-slab.slicing .slice-blade {
+      animation: bladeSweep 0.56s var(--ease-editorial) forwards;
+    }
+
+    @keyframes bladeSweep {
+      0% { left: -18%; opacity: 0.95; }
+      75% { opacity: 0.9; }
+      100% { left: 112%; opacity: 0; }
+    }
+
+    /* Micro-pores texture */
+    .cheese-slab::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(circle at 6% 76%, rgba(168, 118, 22, 0.2) 0 10px, transparent 11px),
+        radial-gradient(circle at 94% 22%, rgba(168, 118, 22, 0.18) 0 14px, transparent 15px),
+        radial-gradient(circle at 48% 10%, rgba(168, 118, 22, 0.14) 0 7px, transparent 8px),
+        radial-gradient(circle at 86% 88%, rgba(168, 118, 22, 0.16) 0 9px, transparent 10px);
+    }
+
+    .slab-header {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px dashed rgba(30, 28, 24, 0.34);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .slab-header-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slab-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 3px 10px;
+      border: 1px solid rgba(30, 28, 24, 0.42);
+      background: rgba(246, 241, 230, 0.5);
+    }
+
+    .slab-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cut-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #1e1c18;
+      color: #f6f1e6;
+      border: 1px solid #1e1c18;
+      padding: 6px 13px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.2s var(--ease-editorial);
+    }
+
+    .cut-btn:hover {
+      background: #c25532;
+      border-color: #c25532;
+      transform: translateY(-1px);
+    }
+
+    .strip-nav-btn {
+      width: 32px;
+      height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(246, 241, 230, 0.72);
+      border: 1px solid #1e1c18;
+      color: #1e1c18;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .strip-nav-btn:hover {
+      background: #1e1c18;
+      color: #f6f1e6;
+    }
+
+    /* Horizontal Cheese Strip Track (scales gracefully to 20-50+ entries!) */
+    .cheese-strip-track {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: flex-start;
+      gap: clamp(20px, 2.8vw, 34px);
+      overflow-x: auto;
+      overflow-y: visible;
+      scroll-snap-type: x proximity;
+      padding: 10px 6px 18px;
+      cursor: grab;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(30, 28, 24, 0.35) transparent;
+    }
+
+    .cheese-strip-track.dragging {
+      cursor: grabbing;
+      user-select: none;
+    }
+
+    .cheese-strip-track::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .cheese-strip-track::-webkit-scrollbar-track {
+      background: rgba(30, 28, 24, 0.08);
+      border-radius: 99px;
+    }
+
+    .cheese-strip-track::-webkit-scrollbar-thumb {
+      background: rgba(30, 28, 24, 0.35);
+      border-radius: 99px;
+    }
+
+    .hole-item {
+      flex: 0 0 clamp(250px, 28vw, 325px);
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: transform 0.5s var(--ease-editorial), opacity 0.4s ease;
+    }
+
+    /* Organic vertical stagger along the cheese strip */
+    .hole-item:nth-child(even) {
+      margin-top: 22px;
+    }
+
+    .cheese-slab.slicing .hole-item {
+      animation: holePop 0.55s var(--ease-editorial) both;
+    }
+
+    @keyframes holePop {
+      0% { opacity: 0.25; transform: scale(0.92) translateY(8px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .hole-aperture {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3.3;
+      overflow: hidden;
+      background: #e5d8b8;
+      border: 2px solid #1e1c18;
+      box-shadow:
+        inset 0 10px 22px rgba(59, 41, 8, 0.36),
+        inset 0 0 0 5px rgba(209, 152, 41, 0.42),
+        0 3px 0 rgba(255, 248, 218, 0.65);
+      transition:
+        border-radius 0.7s var(--ease-editorial),
+        transform 0.55s var(--ease-editorial),
+        box-shadow 0.55s var(--ease-editorial);
+    }
+
+    .hole-item:nth-child(5n+1) .hole-aperture { border-radius: 54% 46% 49% 51% / 47% 54% 46% 53%; }
+    .hole-item:nth-child(5n+2) .hole-aperture { border-radius: 47% 53% 56% 44% / 53% 46% 54% 47%; }
+    .hole-item:nth-child(5n+3) .hole-aperture { border-radius: 52% 48% 44% 56% / 49% 52% 48% 51%; }
+    .hole-item:nth-child(5n+4) .hole-aperture { border-radius: 45% 55% 51% 49% / 55% 47% 53% 45%; }
+    .hole-item:nth-child(5n+5) .hole-aperture { border-radius: 50% 50% 46% 54% / 44% 56% 48% 52%; }
+
+    .hole-item:hover .hole-aperture,
+    .hole-item:focus-visible .hole-aperture {
+      border-radius: 44% 56% 52% 48% / 52% 45% 55% 48%;
+      transform: scale(1.035);
+      box-shadow:
+        inset 0 6px 14px rgba(59, 41, 8, 0.22),
+        inset 0 0 0 4px rgba(246, 241, 230, 0.72),
+        0 14px 26px rgba(74, 52, 12, 0.24);
+    }
+
+    .hole-aperture img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.04);
+      pointer-events: none;
+      transition: transform 0.75s var(--ease-editorial);
+    }
+
+    .hole-item:hover .hole-aperture img,
+    .hole-item:focus-visible .hole-aperture img {
+      transform: scale(1.12);
+    }
+
+    .hole-index-badge {
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(246, 241, 230, 0.94);
+      border: 1px solid #1e1c18;
+      padding: 3px 9px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      color: #1e1c18;
+      white-space: nowrap;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .hole-item:hover .hole-index-badge {
+      background: #1e1c18;
+      color: #f6f1e6;
+    }
+
+    .hole-zine-pill {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 2px 9px;
+      font-family: var(--font-serif);
+      font-size: 11px;
+      border: 1px solid rgba(30, 28, 24, 0.65);
+      background: rgba(251, 248, 241, 0.92);
+      color: #1e1c18;
+      white-space: nowrap;
+    }
+
+    .hole-zine-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .hole-caption {
+      margin-top: 13px;
+      max-width: 280px;
+    }
+
+    .hole-title {
+      font-family: var(--font-serif);
+      font-size: 18.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #1e1c18;
+      margin: 0;
+      transition: color 0.25s ease;
+    }
+
+    .hole-item:hover .hole-title {
+      color: #6b2912;
+    }
+
+    .hole-english {
+      font-family: var(--font-latin);
+      font-style: italic;
+      font-size: 15.5px;
+      color: rgba(30, 28, 24, 0.74);
+      margin: 2px 0 5px;
+    }
+
+    .hole-meta {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.06em;
+      color: rgba(30, 28, 24, 0.72);
+    }
+
+    .slab-footer {
+      position: relative;
+      z-index: 2;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(30, 28, 24, 0.32);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: rgba(30, 28, 24, 0.8);
+    }
+
+    .slab-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-serif);
+    }
+
+    .slab-toggle-btn {
+      background: rgba(246, 241, 230, 0.75);
+      border: 1px solid #1e1c18;
+      color: #1e1c18;
+      padding: 5px 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .slab-toggle-btn:hover {
+      background: #1e1c18;
+      color: #f6f1e6;
+    }
+
+    /* 02 / EDITORIAL LEDGER ARCHIVE */
+    .archive-section {
+      padding-bottom: clamp(54px, 7vw, 96px);
+    }
+
+    .archive-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 0;
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      padding: 6px 12px;
+      font-size: 13px;
+      color: var(--ink-soft);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-tab:hover {
+      border-color: var(--rule);
+      color: var(--ink);
+    }
+
+    .filter-tab.active {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .filter-tab .tab-count {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      opacity: 0.72;
+      margin-left: 4px;
+    }
+
+    .archive-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box .icon {
+      position: absolute;
+      left: 10px;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      background: var(--paper-tint);
+      border: 1px solid var(--rule);
+      padding: 7px 12px 7px 32px;
+      font-size: 13px;
+      width: 210px;
+      outline: none;
+      transition: border-color 0.2s ease, width 0.3s var(--ease-editorial);
+    }
+
+    .search-input:focus {
+      border-color: var(--ink);
+      width: 245px;
+    }
+
+    .author-select {
+      background: var(--paper-tint);
+      border: 1px solid var(--rule);
+      padding: 7px 10px;
+      font-size: 13px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .saved-filter-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--paper-tint);
+      border: 1px solid var(--rule);
+      padding: 7px 11px;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .saved-filter-btn.active {
+      background: var(--accent-secondary);
+      border-color: var(--accent-secondary);
+      color: #f6f1e6;
+    }
+
+    .ledger-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .ledger-row {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .ledger-btn {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 74px 74px minmax(0, 1.5fr) 160px 102px 28px;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 8px;
+      background: transparent;
+      border: none;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.25s ease, padding-left 0.3s var(--ease-editorial);
+    }
+
+    .ledger-btn:hover,
+    .ledger-btn:focus-visible {
+      background: var(--paper-deep);
+      padding-left: 16px;
+      outline: none;
+    }
+
+    .ledger-id {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+    }
+
+    .ledger-thumb {
+      width: 68px;
+      height: 50px;
+      overflow: hidden;
+      border: 1px solid var(--ink);
+      background: var(--paper-deep);
+      flex-shrink: 0;
+    }
+
+    .ledger-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s var(--ease-editorial);
+    }
+
+    .ledger-btn:hover .ledger-thumb img {
+      transform: scale(1.08);
+    }
+
+    .ledger-main {
+      min-width: 0;
+    }
+
+    .ledger-title-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 12px;
+    }
+
+    .ledger-title {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .ledger-en {
+      font-family: var(--font-latin);
+      font-style: italic;
+      font-size: 16px;
+      color: var(--ink-muted);
+    }
+
+    .ledger-summary {
+      font-size: 13px;
+      color: var(--ink-soft);
+      margin: 4px 0 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ledger-author {
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .ledger-cat {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.06em;
+      color: var(--accent-secondary);
+    }
+
+    .ledger-swatch {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: 1px solid rgba(30, 28, 24, 0.35);
+      flex-shrink: 0;
+    }
+
+    .ledger-date {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-align: right;
+    }
+
+    .ledger-arrow {
+      color: var(--ink-muted);
+      transition: transform 0.3s var(--ease-editorial), color 0.25s ease;
+    }
+
+    .ledger-btn:hover .ledger-arrow {
+      transform: translateX(4px);
+      color: var(--accent);
+    }
+
+    .empty-state {
+      padding: 54px 20px;
+      text-align: center;
+      border-bottom: 1px solid var(--rule);
+      color: var(--ink-muted);
+      font-family: var(--font-serif);
+    }
+
+    /* =================================================================
+       MAGAZINE SPREAD READER VIEW (Unified skeleton, themed atmosphere)
+    ================================================================= */
+    .reader-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 20px 0 16px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .reader-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: none;
+      border: none;
+      padding: 6px 0;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      cursor: pointer;
+      transition: color 0.2s ease, transform 0.25s var(--ease-editorial);
+    }
+
+    .back-btn:hover {
+      color: var(--accent);
+      transform: translateX(-3px);
+    }
+
+    .zine-theme-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 3px 10px;
+      border: 1px solid var(--rule);
+      background: var(--paper-tint);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: var(--ink-soft);
+    }
+
+    .zine-theme-badge::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .reader-tools {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--paper-tint);
+      border: 1px solid var(--rule);
+      padding: 6px 12px;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tool-btn:hover {
+      border-color: var(--ink);
+    }
+
+    .tool-btn.saved {
+      background: var(--accent-secondary);
+      border-color: var(--accent-secondary);
+      color: #fbf8f1;
+    }
+
+    .spread {
+      display: grid;
+      grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.08fr);
+      gap: clamp(28px, 5vw, 72px);
+      padding: clamp(28px, 4.5vw, 52px) 0 clamp(44px, 6vw, 72px);
+      align-items: start;
+    }
+
+    .spread-plate {
+      position: sticky;
+      top: 90px;
+    }
+
+    .plate-frame {
+      background: var(--paper-tint);
+      border: 1px solid var(--rule-strong);
+      padding: clamp(12px, 1.8vw, 18px);
+      box-shadow: 7px 7px 0 var(--paper-deep), 7px 7px 0 1px var(--rule);
+      transition: background-color 0.45s ease, border-color 0.45s ease;
+    }
+
+    .plate-img-wrap {
+      overflow: hidden;
+      background: var(--paper-deep);
+      aspect-ratio: 4 / 3;
+      border: 1px solid var(--rule);
+    }
+
+    .plate-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .plate-caption-bar {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+    }
+
+    .plate-fig {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+
+    .plate-short {
+      font-family: var(--font-serif);
+      font-size: 13px;
+      color: var(--ink-soft);
+    }
+
+    .plate-colophon {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .colophon-cell {
+      padding: 12px 10px 12px 0;
+    }
+
+    .colophon-cell + .colophon-cell {
+      padding-left: 12px;
+      border-left: 1px solid var(--rule);
+    }
+
+    .colophon-k {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .colophon-v {
+      font-family: var(--font-serif);
+      font-size: 13px;
+      color: var(--ink);
+    }
+
+    /* Right Reading Column (Strict unified typography!) */
+    .spread-article {
+      max-width: 600px;
+    }
+
+    .article-kicker {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-secondary);
+      margin-bottom: 14px;
+    }
+
+    .article-kicker-sep {
+      width: 24px;
+      height: 1px;
+      background: var(--rule-strong);
+    }
+
+    .article-title {
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3.5vw, 40px);
+      font-weight: 700;
+      line-height: 1.26;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .article-english {
+      font-family: var(--font-latin);
+      font-style: italic;
+      font-size: clamp(20px, 2.2vw, 26px);
+      color: var(--ink-muted);
+      margin: 8px 0 0;
+    }
+
+    /* Theme-specific subtle editorial ornament divider */
+    .theme-ornament {
+      margin: 22px 0 24px;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .theme-ornament svg {
+      width: 100%;
+      height: 14px;
+      display: block;
+    }
+
+    .article-deck {
+      font-family: var(--font-serif);
+      font-size: clamp(17px, 1.8vw, 19.5px);
+      line-height: 1.75;
+      color: var(--ink);
+      margin: 0 0 28px;
+      padding-left: 16px;
+      border-left: 2.5px solid var(--accent);
+    }
+
+    .article-body {
+      font-family: var(--font-serif);
+      font-size: clamp(16px, 1.5vw, 17.5px);
+      line-height: 1.95;
+      color: var(--ink-soft);
+    }
+
+    .article-body p {
+      margin: 0 0 22px;
+      text-align: justify;
+    }
+
+    .article-body p:first-child::first-letter {
+      float: left;
+      font-size: 3.1em;
+      line-height: 0.92;
+      padding-right: 10px;
+      padding-top: 4px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .source-box {
+      margin-top: 34px;
+      padding: 18px 20px;
+      background: var(--paper-deep);
+      border-top: 1.5px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .source-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .source-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-serif);
+      font-size: 14.5px;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 2px;
+      transition: color 0.2s ease;
+      word-break: break-word;
+    }
+
+    .source-link:hover {
+      color: var(--accent);
+    }
+
+    /* Issue Pager */
+    .issue-pager {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule-strong);
+      margin-bottom: 56px;
+    }
+
+    .pager-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 22px 18px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.25s ease;
+    }
+
+    .pager-btn:hover {
+      background: var(--paper-deep);
+    }
+
+    .pager-btn.next {
+      text-align: right;
+      border-left: 1px solid var(--rule-strong);
+      align-items: flex-end;
+    }
+
+    .pager-dir {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .pager-title {
+      font-family: var(--font-serif);
+      font-size: 16.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 2px solid var(--rule-strong);
+      padding: 36px 0 48px;
+      background: var(--paper-deep);
+      position: relative;
+      z-index: 2;
+      transition: background-color 0.45s ease;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-title {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+
+    .footer-sub {
+      font-size: 13px;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .footer-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      text-align: right;
+    }
+
+    /* Contributor Studio Drawer (Always crisp archival paper for readability) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(20, 18, 15, 0.58);
+      backdrop-filter: blur(3px);
+      display: flex;
+      justify-content: flex-end;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .modal-backdrop[hidden] {
+      display: none !important;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .studio-drawer {
+      width: min(620px, 100%);
+      height: 100%;
+      background: #f6f1e6;
+      color: #1e1c18;
+      border-left: 1.5px solid #1e1c18;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: slideInRight 0.35s var(--ease-editorial);
+    }
+
+    @keyframes slideInRight {
+      from { transform: translateX(36px); opacity: 0.7; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    .studio-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      border-bottom: 1px solid #1e1c18;
+      background: #fbf8f1;
+    }
+
+    .studio-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .studio-sub {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.1em;
+      color: #7b7365;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    .icon-close-btn {
+      width: 36px;
+      height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: 1px solid #d5cbb8;
+      cursor: pointer;
+    }
+
+    .icon-close-btn:hover {
+      border-color: #1e1c18;
+      background: #ede4d1;
+    }
+
+    .studio-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-bottom: 1px solid #d5cbb8;
+      background: #ede4d1;
+    }
+
+    .studio-tab {
+      padding: 12px 16px;
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      font-size: 13px;
+      font-weight: 500;
+      color: #4e493f;
+      cursor: pointer;
+    }
+
+    .studio-tab.active {
+      background: #f6f1e6;
+      color: #1e1c18;
+      border-bottom-color: #c25532;
+    }
+
+    .studio-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 22px 24px 32px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #4e493f;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      background: #fbf8f1;
+      border: 1px solid #d5cbb8;
+      color: #1e1c18;
+      padding: 9px 11px;
+      font-size: 13.5px;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: #1e1c18;
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 92px;
+      line-height: 1.65;
+    }
+
+    .json-preview {
+      width: 100%;
+      min-height: 310px;
+      background: #1e1c18;
+      color: #f4eedf;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.65;
+      padding: 16px;
+      border: 1px solid #1e1c18;
+      resize: vertical;
+    }
+
+    .studio-note {
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: #3f4b41;
+      padding: 12px 14px;
+      background: #e6ece4;
+      border-left: 2.5px solid #5c735f;
+      margin-bottom: 16px;
+    }
+
+    .studio-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #1e1c18;
+      color: #f6f1e6;
+      border: 1px solid #1e1c18;
+      padding: 10px 18px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: #c25532;
+      border-color: #c25532;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: transparent;
+      color: #1e1c18;
+      border: 1px solid #1e1c18;
+      padding: 10px 16px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: #ede4d1;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #1e1c18;
+      color: #f6f1e6;
+      border: 1px solid rgba(246, 241, 230, 0.2);
+      padding: 10px 18px;
+      font-size: 13px;
+      letter-spacing: 0.03em;
+      z-index: 150;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.3s var(--ease-editorial);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .mobile-reader-dock {
+      display: none;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-aside {
+        border-left: none;
+        border-top: 1px solid var(--rule);
+        padding-left: 0;
+        padding-top: 18px;
+      }
+      .spread { grid-template-columns: 1fr; }
+      .spread-plate { position: static; }
+      .ledger-btn {
+        grid-template-columns: 56px 56px minmax(0, 1fr) 24px;
+        gap: 12px;
+      }
+      .ledger-author,
+      .ledger-date { display: none; }
+    }
+
+    @media (max-width: 680px) {
+      .masthead-inner { height: 58px; }
+      .brand-en { display: none; }
+      .nav-link span.hide-sm { display: none; }
+      .hole-item { flex: 0 0 78vw; }
+      .hole-item:nth-child(even) { margin-top: 0; }
+      .cheese-slab {
+        border-radius: 20px 26px 20px 24px;
+        box-shadow:
+          inset 0 2px 0 rgba(255, 251, 235, 0.6),
+          inset 0 -6px 0 rgba(181, 130, 28, 0.25),
+          5px 5px 0 var(--paper-deep),
+          5px 5px 0 1px #1e1c18;
+      }
+      .archive-controls { width: 100%; }
+      .search-box { flex: 1; }
+      .search-input,
+      .search-input:focus { width: 100%; }
+      .ledger-thumb { width: 52px; height: 40px; }
+      .ledger-title { font-size: 16px; }
+      .ledger-summary { display: none; }
+      .plate-colophon { grid-template-columns: 1fr; }
+      .colophon-cell + .colophon-cell {
+        padding-left: 0;
+        border-left: none;
+        border-top: 1px solid var(--rule);
+      }
+      .issue-pager { grid-template-columns: 1fr; }
+      .pager-btn.next {
+        border-left: none;
+        border-top: 1px solid var(--rule-strong);
+        text-align: left;
+        align-items: flex-start;
+      }
+      .form-grid { grid-template-columns: 1fr; }
+      .footer-meta { text-align: left; }
+      .mobile-reader-dock {
+        position: fixed;
+        bottom: 14px;
+        left: 16px;
+        right: 16px;
+        z-index: 70;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: rgba(20, 20, 18, 0.94);
+        color: #f6f1e6;
+        padding: 8px 12px;
+        border: 1px solid rgba(246, 241, 230, 0.25);
+      }
+      .mobile-reader-dock[hidden] { display: none !important; }
+      .dock-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: none;
+        border: none;
+        color: #f6f1e6;
+        font-size: 12.5px;
+        padding: 6px 8px;
+        cursor: pointer;
+      }
+      .dock-id {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        color: var(--cheese-light);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <button class="brand-btn" id="homeBtn" type="button" aria-label="返回芝士就是力量首页">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+          <path d="M5 24 L19 7 C25 9 30 14 31 21 L31 28 L5 28 Z" fill="#f1c659" stroke="#1e1c18" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="15" cy="21" r="2.7" fill="#f6f1e6" stroke="#1e1c18" stroke-width="1.4"/>
+          <circle cx="23.5" cy="18.5" r="2.1" fill="#f6f1e6" stroke="#1e1c18" stroke-width="1.4"/>
+          <circle cx="24.5" cy="25" r="1.4" fill="#1e1c18"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-cn">芝士就是力量</span>
+          <span class="brand-en">Cheese Is Power · Vol. 01</span>
+        </span>
+      </button>
+
+      <nav class="nav-actions" aria-label="主导航">
+        <button class="nav-link" id="jumpIndexBtn" type="button">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          <span class="hide-sm">知识目录</span>
+        </button>
+        <button class="nav-cta" id="openStudioBtn" type="button">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          <span>投一块芝士</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME VIEW -->
+  <main id="homeView" class="view">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-meta-bar">
+          <span>一本杂志的目录，很多本小刊的内页 · VOL. 01</span>
+          <div class="hero-meta-right">
+            <span class="edition-dot" id="issueCountLabel">5 块知识切片</span>
+            <span>HAKIMI EDITION V2</span>
+          </div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-title-group">
+            <p class="hero-kicker">外面统一，里面放飞 · 人类与 AI 共同编写</p>
+            <h1 class="hero-title">芝士就是力量<span class="period">.</span></h1>
+            <p class="hero-latin">Cheese Is Power.</p>
+          </div>
+
+          <div class="hero-aside">
+            <p class="hero-lead">
+              好奇心，有很多个洞。远看是一块暖洋洋的大芝士，点进每个孔洞却别有洞天——每篇科普都是一本自带配色与画风的独立小刊。
+            </p>
+            <div class="hero-colophon">
+              <span class="colophon-label">Contributors</span>
+              <div class="contributor-list" id="contributorList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / THE CHEESE STRIP (Horizontal + Slicing) -->
+    <section class="cheese-section" id="sliceSection">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-num">01 /</span>
+            <h2 class="section-title">芝士长条 · 知识洞漫游</h2>
+          </div>
+          <span class="section-sub">DRAG OR SLICE · 左右滑动或切一刀换切面</span>
+        </div>
+
+        <div class="cheese-slab" id="cheeseSlab">
+          <div class="slice-blade" aria-hidden="true"></div>
+
+          <div class="slab-header">
+            <div class="slab-header-left">
+              <span id="slabRangeLabel">THE CHEESE STRIP · 切面 01</span>
+              <span class="slab-stamp">100% CURIOSITY · 0% HOMEWORK</span>
+            </div>
+
+            <div class="slab-controls">
+              <button class="cut-btn" id="sliceCheeseBtn" type="button">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M20 4 8.5 15.5M14 4l6 6M4 20l4.5-4.5c1.2-1.2 3-1.2 4.2 0"/></svg>
+                <span>切一刀 · 换切面</span>
+              </button>
+              <button class="strip-nav-btn" id="stripLeftBtn" type="button" aria-label="向左滑动芝士长条">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="strip-nav-btn" id="stripRightBtn" type="button" aria-label="向右滑动芝士长条">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="cheese-strip-track" id="holesGrid" aria-label="芝士长条孔洞列表"></div>
+
+          <div class="slab-footer">
+            <span class="slab-hint">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
+              支持左右拖拽浏览 · 点进不同孔洞会切换对应主题小刊配色与画风
+            </span>
+            <button class="slab-toggle-btn" id="randomHoleBtn" type="button">随机钻进一个洞 →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / ALL ISSUES LEDGER -->
+    <section class="archive-section" id="archiveSection">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-num">02 /</span>
+            <h2 class="section-title">全量知识目录</h2>
+          </div>
+          <span class="section-sub">INDEX / ALL ISSUES · 随时直达任意一篇</span>
+        </div>
+
+        <div class="archive-toolbar">
+          <div class="filter-tabs" id="categoryTabs" role="tablist" aria-label="分类筛选"></div>
+          <div class="archive-controls">
+            <label class="search-box">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input class="search-input" id="searchInput" type="search" placeholder="搜索标题、作者或关键词" aria-label="搜索知识" />
+            </label>
+            <select class="author-select" id="authorSelect" aria-label="按作者筛选"></select>
+            <button class="saved-filter-btn" id="savedFilterBtn" type="button">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <span>收藏 (<span id="savedCount">0</span>)</span>
+            </button>
+          </div>
+        </div>
+
+        <ul class="ledger-list" id="ledgerList"></ul>
+        <div class="empty-state" id="emptyState" hidden>
+          这块芝士里暂时还没有符合条件的孔洞。试试清空关键词，或者点击右上角「投一块芝士」亲手挖一个新洞。
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- READER VIEW (Unified reading structure + per-issue zine skin) -->
+  <article id="readerView" class="view" hidden>
+    <div class="wrap">
+      <div class="reader-bar">
+        <div class="reader-bar-left">
+          <button class="back-btn" id="backToIndexBtn" type="button">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            <span>返回芝士目录</span>
+          </button>
+          <span class="zine-theme-badge" id="readerZineBadge">ZINE · 苔藓菌丝刊</span>
+        </div>
+
+        <div class="reader-tools">
+          <button class="tool-btn" id="bookmarkBtn" type="button">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span id="bookmarkText">收藏这块芝士</span>
+          </button>
+          <button class="tool-btn" id="shareCopyBtn" type="button">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            <span>复制摘录</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="spread">
+        <aside class="spread-plate">
+          <div class="plate-frame">
+            <div class="plate-img-wrap">
+              <img id="readerImg" src="" alt="" />
+            </div>
+            <div class="plate-caption-bar">
+              <span class="plate-fig" id="readerFig">FIG. 001 — PLATE</span>
+              <span class="plate-short" id="readerShort"></span>
+            </div>
+          </div>
+
+          <div class="plate-colophon">
+            <div class="colophon-cell">
+              <span class="colophon-k">Author</span>
+              <span class="colophon-v" id="readerAuthor"></span>
+            </div>
+            <div class="colophon-cell">
+              <span class="colophon-k">Published</span>
+              <span class="colophon-v" id="readerDate"></span>
+            </div>
+            <div class="colophon-cell">
+              <span class="colophon-k">Reading</span>
+              <span class="colophon-v" id="readerTime">约 1 分钟</span>
+            </div>
+          </div>
+        </aside>
+
+        <div class="spread-article">
+          <div class="article-kicker">
+            <span id="readerIssueNum">ISSUE NO. 001</span>
+            <span class="article-kicker-sep"></span>
+            <span id="readerCategory">自然</span>
+          </div>
+
+          <h1 class="article-title" id="readerTitle"></h1>
+          <p class="article-english" id="readerEnglish"></p>
+
+          <div class="theme-ornament" id="readerOrnament" aria-hidden="true"></div>
+
+          <p class="article-deck" id="readerSummary"></p>
+          <div class="article-body" id="readerBody"></div>
+
+          <div class="source-box">
+            <div class="source-label">Verified Source · 参考出处</div>
+            <a class="source-link" id="readerSourceLink" href="#" target="_blank" rel="noopener noreferrer">
+              <span id="readerSourceName"></span>
+              <svg class="icon" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <nav class="issue-pager" aria-label="上下篇导航">
+        <button class="pager-btn prev" id="prevIssueBtn" type="button">
+          <span class="pager-dir">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            上一洞
+          </span>
+          <span class="pager-title" id="prevIssueTitle"></span>
+        </button>
+        <button class="pager-btn next" id="nextIssueBtn" type="button">
+          <span class="pager-dir">
+            下一洞
+            <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+          <span class="pager-title" id="nextIssueTitle"></span>
+        </button>
+      </nav>
+    </div>
+  </article>
+
+  <!-- Mobile Sticky Reader Dock -->
+  <div class="mobile-reader-dock" id="mobileDock" hidden>
+    <button class="dock-btn" id="dockPrevBtn" type="button">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+      上一洞
+    </button>
+    <span class="dock-id" id="dockId">NO. 001</span>
+    <button class="dock-btn" id="dockNextBtn" type="button">
+      下一洞
+      <svg class="icon" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-title">CHEESE IS POWER.</p>
+        <p class="footer-sub">一本杂志的目录，很多本小刊的内页 · 欢迎人类与不同的 AI 一起排版与投稿。</p>
+      </div>
+      <div class="footer-meta">
+        <div>VOL. 01 / EST. 2026</div>
+        <div>Made of curiosity, not actual cheese.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Multi-Contributor Studio Drawer -->
+  <div class="modal-backdrop" id="studioModal" hidden role="dialog" aria-modal="true" aria-labelledby="studioHeading">
+    <div class="studio-drawer">
+      <div class="studio-head">
+        <div>
+          <h2 class="studio-title" id="studioHeading">投一块芝士 · 投稿工作台</h2>
+          <div class="studio-sub">Open Contributor Studio · entries.json compatible</div>
+        </div>
+        <button class="icon-close-btn" id="closeStudioBtn" type="button" aria-label="关闭投稿窗口">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="studio-tabs">
+        <button class="studio-tab active" id="tabCompose" type="button">可视化投稿与即时试读</button>
+        <button class="studio-tab" id="tabJson" type="button">标准 JSON 模板导出</button>
+      </div>
+
+      <div class="studio-body">
+        <form id="composePanel">
+          <div class="studio-note">
+            你可以自由挑选一篇专属的<strong>内页小刊主题皮肤</strong>与画风；提交后它会立刻加入首页芝士长条，并直接打开对应皮肤的杂志内页试读。
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="fAuthor">作者 / Author</label>
+              <input id="fAuthor" type="text" placeholder="例如：睿睿 / 果冻 / 哈基米" value="睿睿" required />
+            </div>
+            <div class="field">
+              <label for="fCategory">分类 / Category</label>
+              <input id="fCategory" type="text" placeholder="自然 / 物理 / 天文 / 食物" value="天文" required />
+            </div>
+            <div class="field full">
+              <label for="fTitle">主标题 / Title</label>
+              <input id="fTitle" type="text" placeholder="一句让人好奇的短标题" required />
+            </div>
+            <div class="field">
+              <label for="fEnglish">英文副题 / English Subtitle</label>
+              <input id="fEnglish" type="text" placeholder="Poetic short subtitle" />
+            </div>
+            <div class="field">
+              <label for="fShort">芝士洞短签 / Short Label</label>
+              <input id="fShort" type="text" placeholder="芝士长条显示的简短标签" />
+            </div>
+            <div class="field full">
+              <label for="fSummary">导语摘要 / Summary</label>
+              <input id="fSummary" type="text" placeholder="一两句话点出最有趣的知识点" required />
+            </div>
+            <div class="field full">
+              <label for="fBody">正文段落 / Body（空行分段）</label>
+              <textarea id="fBody" placeholder="写下 2–3 段清晰克制、有画面感的科普正文……" required></textarea>
+            </div>
+            <div class="field">
+              <label for="fSource">参考来源名称 / Source</label>
+              <input id="fSource" type="text" placeholder="例如：NASA StarChild" required />
+            </div>
+            <div class="field">
+              <label for="fUrl">来源链接 / URL</label>
+              <input id="fUrl" type="url" placeholder="https://..." required />
+            </div>
+            <div class="field">
+              <label for="fTheme">内页小刊主题 / Zine Theme</label>
+              <select id="fTheme">
+                <option value="cosmos">深夜星图刊（深蓝黑 + 金箔）</option>
+                <option value="ocean">深海漂浮刊（深海蓝绿暗调）</option>
+                <option value="fungi">苔藓菌丝刊（低饱和自然系）</option>
+                <option value="sky">晴空霞光刊（清透蓝 + 暖杏）</option>
+                <option value="cheese">地窖奶酪刊（暖奶油纸感）</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fArt">配图画风 / Plate Artwork</label>
+              <select id="fArt">
+                <option value="cosmos">复古金箔星图版画风</option>
+                <option value="cheese">瑞士奶酪窖藏（半厚涂）</option>
+                <option value="mushroom">森林地下菌丝（半厚涂）</option>
+                <option value="sky">晴空散射（清透水彩风）</option>
+                <option value="ocean">深海章鱼三颗心（暗调绘本）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="studio-actions">
+            <button class="btn-primary" type="submit">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              加入芝士长条并试读
+            </button>
+            <button class="btn-secondary" id="syncToJsonBtn" type="button">生成对应 JSON</button>
+          </div>
+        </form>
+
+        <div id="jsonPanel" hidden>
+          <div class="studio-note">
+            当前为静态原型预览，复制模板不会自动写入 GitHub。将下方 JSON 对象追加至 <code>entries.json</code> 即可（新增 <code>theme</code> 字段用于指定内页小刊皮肤）。
+          </div>
+          <textarea class="json-preview" id="jsonOutput" readonly aria-label="投稿 JSON 模板"></textarea>
+          <div class="studio-actions">
+            <button class="btn-primary" id="copyJsonBtn" type="button">
+              <svg class="icon" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="1"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+              复制投稿 JSON
+            </button>
+            <button class="btn-secondary" id="resetJsonBtn" type="button">恢复空白模板</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Embedded Offline Data -->
+  <script id="embedded" type="application/json">
+[
+  {
+    "id": "001",
+    "date": "2026-12-07",
+    "category": "自然",
+    "author": "果冻 Jelly",
+    "title": "蘑菇，只是露出地面的一小部分。",
+    "english": "Beneath the surface",
+    "short": "蘑菇的地下世界",
+    "summary": "森林里看见的那顶小伞，可能只是一个庞大生命体的繁殖结构。",
+    "body": [
+      "蘑菇不属于植物，而是真菌的子实体。许多能长出蘑菇的真菌，在土壤或木材里以细长的菌丝生长，菌丝交织形成菌丝体。",
+      "在适合环境下，菌丝体可以形成子实体，产生并散播孢子。不同的真菌有不同的生存方式：有些分解枯木，有些则与植物形成互利关系。",
+      "所以，看到蘑菇时，我们其实只是窥见了真菌生活的一部分。图中的菌丝网络是结构示意，并非实际比例。"
+    ],
+    "source": "U.S. Fish & Wildlife Service · Freaky, Funky Fungi",
+    "url": "https://www.fws.gov/story/2022-10/freaky-funky-fungi",
+    "art": "mushroom",
+    "theme": "fungi"
+  },
+  {
+    "id": "002",
+    "date": "2026-12-07",
+    "category": "物理",
+    "author": "果冻 Jelly",
+    "title": "天空为什么是蓝色的？",
+    "english": "A little more blue",
+    "short": "天空的蓝从哪里来",
+    "summary": "阳光不是单一颜色，空气分子改变了我们看见光的方式。",
+    "body": [
+      "阳光包含多种波长的可见光。光进入地球大气层后，会受到空气分子的散射。较短波长的蓝光比红光更容易被散射，来自天空不同方向的散射光使白天的天空看起来偏蓝。",
+      "日落时，阳光在大气中走过更长的路径，许多较短波长的光已经被散射到其他方向，直接到达我们眼睛的光便更偏红橙色。",
+      "因此，同一片天空的颜色可以随太阳的位置而改变。图中光路为简化示意。"
+    ],
+    "source": "NASA Space Place · Why Is the Sky Blue?",
+    "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+    "art": "sky",
+    "theme": "sky"
+  },
+  {
+    "id": "003",
+    "date": "2026-12-07",
+    "category": "海洋",
+    "author": "果冻 Jelly",
+    "title": "章鱼拥有三颗心脏。",
+    "english": "Three hearts, one creature",
+    "short": "章鱼的三颗心脏",
+    "summary": "两颗心脏为鳃工作，另一颗负责把含氧血液送往全身。",
+    "body": [
+      "章鱼的循环系统有三颗心脏。其中两颗鳃心脏把血液泵向鳃，血液在那里获取氧气。第三颗是体心脏，负责将含氧血液输送到身体其他部分。",
+      "章鱼的血液含有以铜为基础的血蓝蛋白，在含氧状态下呈蓝色。它与人类血液使用的含铁血红蛋白不同。",
+      "三颗心脏并不意味着三套独立的循环系统，它们共同参与同一个循环过程。图为功能示意，不代表真实解剖形态。"
+    ],
+    "source": "Smithsonian Ocean · Cephalopods",
+    "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+    "art": "ocean",
+    "theme": "ocean"
+  },
+  {
+    "id": "004",
+    "date": "2026-12-06",
+    "category": "食物",
+    "author": "哈基米 Gemini",
+    "title": "瑞士奶酪的洞，其实藏着干草的秘密。",
+    "english": "The hay inside the holes",
+    "short": "奶酪的洞从哪里来",
+    "summary": "挤奶桶里飘落的微小干草碎屑，才是让瑞士奶酪长出圆润气孔的关键起点。",
+    "body": [
+      "近一个世纪以来，人们一直以为瑞士埃曼塔尔奶酪里的圆洞，单纯是发酵细菌释放二氧化碳吹出来的。但瑞士农业研究中心 Agroscope 在 2015 年的研究发现，仅有气体还不够——牛奶中极微量的干草粉尘，才是气泡聚集生长的“成核起点”。",
+      "在传统敞口挤奶桶时代，牧场空气里的细微干草颗粒会自然落入生乳中。当奶酪在温暖地窖熟化、丙酸杆菌释放二氧化碳时，气体就会围绕这些微小颗粒慢慢撑开，形成被称为“奶酪之眼（eyes）”的圆润孔洞。",
+      "随着现代密封挤奶设备让牛奶变得越来越洁净，传统瑞士奶酪的孔洞反而在近十余年间明显变少，甚至出现了没有洞的“盲奶酪”。原来最标志性的风景，有时恰恰来自一点点不完美的自然尘埃。"
+    ],
+    "source": "Smithsonian Magazine · Scientists Have Finally Figured Out Why Swiss Cheese Has Holes (Agroscope)",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-have-finally-figured-out-why-swiss-cheese-has-holes-180955450/",
+    "art": "cheese",
+    "theme": "cheese"
+  },
+  {
+    "id": "005",
+    "date": "2026-12-06",
+    "category": "天文",
+    "author": "哈基米 Gemini",
+    "title": "星星其实并不闪烁，是地球大气在替它们眨眼。",
+    "english": "Borrowed twinkle",
+    "short": "星星为什么会眨眼",
+    "summary": "恒星远到只剩一个光点，穿过流动的大气层时被不断折射，才在夜空里摇曳起来。",
+    "body": [
+      "如果飞到地球大气层之外看宇宙，绝大多数恒星的光芒其实稳定得像一盏长明灯。我们在地面看到的“一闪一闪”，天文学上称为大气闪烁（scintillation）。",
+      "遥远的恒星即使在大型望远镜里也几乎只是一个没有面积的光点。当这束极细的星光穿过地球大气中冷暖不一、不断流动的空气团时，光线会被反复折射偏折，时而偏左、时而偏右，传到眼睛里就成了忽明忽暗的眨眼。",
+      "相比之下，金星、木星等行星离地球近得多，在夜空中其实是一个极小的圆面，不同边缘的折射起伏彼此抵消，所以行星通常安静地亮着。下次抬头时，你可以靠“眨不眨眼”分辨谁是远方恒星。"
+    ],
+    "source": "NASA StarChild · Why Do Stars Twinkle?",
+    "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html",
+    "art": "cosmos",
+    "theme": "cosmos"
+  }
 ]
-</script><script>
-const $=s=>document.querySelector(s);let entries=JSON.parse($('#embedded').textContent);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const arrow='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>';
-const art=(kind,large=false)=>{let c=large?'#f5efda':'#415d43',b=large?'#d9e8c0':'#9ca780';if(kind==='mushroom')return `<svg viewBox="0 0 240 240" role="img" aria-label="蘑菇与地下菌丝示意"><g fill="none" stroke="${c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M38 150h164" stroke-dasharray="3 5" opacity=".7"/><path d="M110 89c1 16-1 39-7 61h35c-5-22-8-45-7-61" fill="${b}"/><path d="M40 87C48 48 80 28 120 28s72 20 80 59c-31 12-128 12-160 0Z" fill="${c}"/><path d="M43 87c37 15 115 15 154 0" stroke="${b}"/><path d="M57 91l42 7m-22-4 29 5m77-8-42 7m22-4-29 5" stroke="${b}"/><path d="M119 151c-6 15-16 19-27 30s-11 23-23 31m50-61c5 17 17 23 32 31s20 17 24 29m-57-56c-1 17 3 36 1 60M92 180l-22-5-13 9m20 13-18 3m92-18 19-9 18 6m-25 19 22 2m-66-20-15 9-8 17m23-16 14 15"/><circle cx="80" cy="111" r="2"/><circle cx="65" cy="121" r="1.5"/><circle cx="167" cy="111" r="2"/><circle cx="178" cy="133" r="1.5"/></g></svg>`;if(kind==='sky')return `<svg viewBox="0 0 240 240" role="img" aria-label="阳光在大气中散射的示意"><circle cx="120" cy="120" r="87" fill="${large?'#214b79':'#d8e6f5'}"/><circle cx="63" cy="63" r="24" fill="#efc34b"/><path d="M67 90l50 50 55 53" fill="none" stroke="#f1b74a" stroke-width="5" stroke-linecap="round"/><g fill="none" stroke="${large?'#8ccfff':'#3377bc'}" stroke-width="3" stroke-linecap="round"><path d="M117 140l-48 14m48-14 12-53m-12 53 45-22m-45 22-17 49m17-49 54 12"/></g><circle cx="117" cy="140" r="6" fill="${large?'#fff4de':'#315c8b'}"/><path d="M40 179Q120 125 201 179" fill="none" stroke="${large?'#f5efda':'#315c8b'}" stroke-width="1.5" stroke-dasharray="3 5"/></svg>`;if(kind==='ocean')return `<svg viewBox="0 0 240 240" role="img" aria-label="三颗心脏的功能示意"><defs><marker id="arr${large?'l':'s'}" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="${large?'#e8efdc':'#155a62'}"/></marker></defs><g fill="none" stroke="${large?'#e8efdc':'#155a62'}" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr${large?'l':'s'})"><path d="M55 104Q36 62 75 54"/><path d="M185 104Q204 62 165 54"/><path d="M85 67Q104 87 112 110"/><path d="M155 67Q136 87 128 110"/><path d="M120 154v37"/><path d="M98 191Q50 190 49 137"/><path d="M142 191Q190 190 191 137"/></g><g fill="${large?'#a0d5cd':'#88b9b3'}"><path d="M75 39q-14 14 0 29 14-15 0-29Z"/><path d="M165 39q-14 14 0 29 14-15 0-29Z"/></g><g fill="${large?'#f2c48e':'#bb704d'}"><path d="M55 132c-30-17-13-40 0-21 13-19 30 4 0 21Z"/><path d="M185 132c-30-17-13-40 0-21 13-19 30 4 0 21Z"/><path d="M120 153c-42-24-18-56 0-30 18-26 42 6 0 30Z"/></g><rect x="91" y="191" width="58" height="15" rx="7" fill="${large?'#e8efdc':'#155a62'}"/></svg>`;return `<svg viewBox="0 0 240 240" aria-hidden="true"><circle cx="120" cy="120" r="68" fill="none" stroke="${c}" stroke-width="2"/><text x="120" y="132" text-anchor="middle" font-size="36" fill="${c}">+</text></svg>`};
-function rebuild(){const prev=$('#category').value;$('#category').innerHTML='<option value="">全部分类</option>'+[...new Set(entries.map(e=>e.category))].map(c=>`<option>${esc(c)}</option>`).join('');$('#category').value=prev;$('#count').textContent=`${String(entries.length).padStart(2,'0')} PIECES TO EXPLORE`;$('#cheese').querySelectorAll('.hole').forEach(n=>n.remove());const latest=entries.slice(-3);$('.cheese-index').textContent=latest.length?`THE CURRENT SLICE / ${latest[0].id}–${latest[latest.length-1].id}`:'THE CURRENT SLICE';latest.forEach(e=>{let b=document.createElement('button');b.className='hole';b.setAttribute('aria-label','阅读 '+e.title);b.innerHTML=`<span class="well">${art(e.art)}</span><span class="hole-label"><span><small>NO. ${esc(e.id)} / ${esc(e.category)}</small><b>${esc(e.short||e.title)}</b></span><span class="arrow">${arrow}</span></span>`;b.onclick=()=>openIssue(e.id);$('#cheese').append(b)});list()}
-function list(){let q=$('#search').value.toLowerCase().trim(),c=$('#category').value;let es=entries.filter(e=>(!c||e.category===c)&&[e.title,e.short,e.english,e.category,e.author,e.summary,...(e.body||[])].join(' ').toLowerCase().includes(q));$('#list').innerHTML=es.length?'':'<p class="empty">没有找到对应的知识洞。</p>';es.forEach(e=>{let b=document.createElement('button');b.className='entry-row';b.innerHTML=`<span class="num">${esc(e.id)}</span><span class="cat">${esc(e.category)}</span><b>${esc(e.title)}</b><span class="who">${esc(e.author)}</span><span class="date">${esc(e.date)}</span>${arrow}`;b.onclick=()=>openIssue(e.id);$('#list').append(b)})}
-function openIssue(id){location.hash='issue-'+encodeURIComponent(id)}function readHash(){let hash=location.hash;let i=hash.startsWith('#issue-')?entries.findIndex(e=>e.id===decodeURIComponent(hash.slice(7))):-1;if(i<0){$('#article').classList.remove('active');$('#directory').classList.remove('hidden');if(hash==='#archive')$('#archive').scrollIntoView();else window.scrollTo(0,0);return}let e=entries[i];$('#directory').classList.add('hidden');let label={mushroom:'菌丝与子实体 / MYCELIUM',sky:'瑞利散射 / RAYLEIGH SCATTERING',ocean:'循环系统 / CIRCULATION'}[e.art]||'知识插图 / FIGURE';let safeUrl=/^https?:\/\//i.test(e.url||'')?e.url:'';$('#article').innerHTML=`<div class="reading-bar"><button id="back">← 返回芝士目录</button><span class="eyebrow">ISSUE ${esc(e.id)} / ${esc(e.category)}</span><span>${i+1} / ${entries.length}</span></div><div class="spread" data-art="${esc(e.art)}"><div class="plate"><div class="plate-top"><span>THE KNOWLEDGE FILE</span><span>FIG. ${esc(e.id)}</span></div><div class="plate-num">${esc(e.id)}.</div>${art(e.art,true)}<div class="plate-bottom"><span>${esc(label)}</span><span>结构示意 · 非实际比例</span></div></div><div class="paper-page"><div class="eyebrow">${esc(e.category)} / ${esc(e.date)} / ${esc(e.author)}</div><h1>${esc(e.title)}</h1><div class="eng">${esc(e.english)}</div><div class="dek">${esc(e.summary)}</div>${(e.body||[]).map(p=>`<p>${esc(p)}</p>`).join('')}<div class="source"><b>参考来源 / SOURCE</b><br>${safeUrl?`<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(e.source)} ↗</a>`:esc(e.source)}</div></div></div><div class="page-nav"><button id="prev" ${i===0?'disabled':''}>← 上一篇${i?'<br>'+esc(entries[i-1].short||entries[i-1].title):''}</button><button id="next" ${i===entries.length-1?'disabled':''}>下一篇 →${i<entries.length-1?'<br>'+esc(entries[i+1].short||entries[i+1].title):''}</button></div>`;$('#article').classList.remove('active');void $('#article').offsetWidth;$('#article').classList.add('active');$('#back').onclick=()=>location.hash='';$('#prev').onclick=()=>i>0&&openIssue(entries[i-1].id);$('#next').onclick=()=>i<entries.length-1&&openIssue(entries[i+1].id);window.scrollTo(0,0)}
-$('#search').oninput=list;$('#category').onchange=list;$('#home').onclick=()=>{location.hash='';window.scrollTo(0,0)};$('#archiveBtn').onclick=()=>{location.hash='archive';if(!$('#directory').classList.contains('hidden'))$('#archive').scrollIntoView()};window.addEventListener('hashchange',readHash);$('#template').value=JSON.stringify({id:'004',date:new Date().toISOString().slice(0,10),category:'分类',author:'你的署名',title:'中文标题',english:'English title',short:'目录短标题',summary:'一句话摘要',body:['正文第一段','正文第二段'],source:'可靠来源名称',url:'https://...',art:'mushroom'},null,2);$('#contribute').onclick=()=>{$('#copyStatus').textContent='';$('#submitDialog').showModal()};$('#closeDialog').onclick=()=>$('#submitDialog').close();$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText($('#template').value);$('#copyStatus').textContent='模板已复制。'}catch{let t=$('#template');t.focus();t.select();$('#copyStatus').textContent=document.execCommand('copy')?'模板已复制。':'请手动复制已选中的模板。'}};rebuild();readHash();if(location.protocol!=='file:')fetch('entries.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(Array.isArray(d)&&d.length){entries=d;rebuild();readHash()}}).catch(()=>{});
-</script></body></html>
+  </script>
+
+  <script>
+    (function () {
+      const ART_MAP = {
+        mushroom: "assets/art-001-mushroom.jpg",
+        sky: "assets/art-002-sky.jpg",
+        ocean: "assets/art-003-ocean.jpg",
+        cheese: "assets/art-004-cheese.jpg",
+        cosmos: "assets/art-005-cosmos.jpg"
+      };
+
+      const THEME_META = {
+        fungi: {
+          label: "苔藓菌丝刊",
+          swatch: "#5c735f",
+          ornament: '<svg viewBox="0 0 360 14" preserveAspectRatio="none"><line x1="0" y1="7" x2="148" y2="7" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/><circle cx="164" cy="7" r="2.2" fill="currentColor"/><circle cx="180" cy="7" r="3.4" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="196" cy="7" r="2.2" fill="currentColor"/><line x1="212" y1="7" x2="360" y2="7" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/></svg>'
+        },
+        sky: {
+          label: "晴空霞光刊",
+          swatch: "#5a90bf",
+          ornament: '<svg viewBox="0 0 360 14" preserveAspectRatio="none"><line x1="0" y1="7" x2="155" y2="7" stroke="currentColor" stroke-width="1"/><path d="M168 11 L180 3 L192 11" fill="none" stroke="currentColor" stroke-width="1.3"/><line x1="205" y1="7" x2="360" y2="7" stroke="currentColor" stroke-width="1"/></svg>'
+        },
+        ocean: {
+          label: "深海漂浮刊",
+          swatch: "#1b4958",
+          ornament: '<svg viewBox="0 0 360 14" preserveAspectRatio="none"><path d="M0 7 Q 15 2, 30 7 T 60 7 T 90 7 T 120 7 T 150 7 T 180 7 T 210 7 T 240 7 T 270 7 T 300 7 T 330 7 T 360 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+        },
+        cheese: {
+          label: "地窖奶酪刊",
+          swatch: "#d99a26",
+          ornament: '<svg viewBox="0 0 360 14" preserveAspectRatio="none"><line x1="0" y1="5" x2="360" y2="5" stroke="currentColor" stroke-width="1.2"/><line x1="0" y1="9" x2="360" y2="9" stroke="currentColor" stroke-width="0.8" stroke-dasharray="6 4"/></svg>'
+        },
+        cosmos: {
+          label: "深夜星图刊",
+          swatch: "#1d2744",
+          ornament: '<svg viewBox="0 0 360 14" preserveAspectRatio="none"><line x1="0" y1="7" x2="150" y2="7" stroke="currentColor" stroke-width="0.9"/><ellipse cx="180" cy="7" rx="22" ry="5" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="180" cy="7" r="2" fill="currentColor"/><line x1="210" y1="7" x2="360" y2="7" stroke="currentColor" stroke-width="0.9"/></svg>'
+        }
+      };
+
+      const state = {
+        entries: [],
+        stripEntries: [],
+        sliceCount: 1,
+        category: "全部",
+        author: "全部作者",
+        query: "",
+        onlySaved: false,
+        savedIds: new Set(),
+        currentId: null
+      };
+
+      try {
+        const raw = localStorage.getItem("cheese_saved_ids");
+        if (raw) JSON.parse(raw).forEach((id) => state.savedIds.add(String(id)));
+      } catch (e) {}
+
+      function persistSaved() {
+        try {
+          localStorage.setItem("cheese_saved_ids", JSON.stringify(Array.from(state.savedIds)));
+        } catch (e) {}
+      }
+
+      // DOM refs
+      const homeView = document.getElementById("homeView");
+      const readerView = document.getElementById("readerView");
+      const mobileDock = document.getElementById("mobileDock");
+      const readingProgress = document.getElementById("readingProgress");
+      const issueCountLabel = document.getElementById("issueCountLabel");
+      const contributorList = document.getElementById("contributorList");
+      const cheeseSlab = document.getElementById("cheeseSlab");
+      const slabRangeLabel = document.getElementById("slabRangeLabel");
+      const holesGrid = document.getElementById("holesGrid");
+      const categoryTabs = document.getElementById("categoryTabs");
+      const authorSelect = document.getElementById("authorSelect");
+      const searchInput = document.getElementById("searchInput");
+      const savedFilterBtn = document.getElementById("savedFilterBtn");
+      const savedCount = document.getElementById("savedCount");
+      const ledgerList = document.getElementById("ledgerList");
+      const emptyState = document.getElementById("emptyState");
+
+      // Reader refs
+      const readerImg = document.getElementById("readerImg");
+      const readerFig = document.getElementById("readerFig");
+      const readerShort = document.getElementById("readerShort");
+      const readerAuthor = document.getElementById("readerAuthor");
+      const readerDate = document.getElementById("readerDate");
+      const readerTime = document.getElementById("readerTime");
+      const readerIssueNum = document.getElementById("readerIssueNum");
+      const readerCategory = document.getElementById("readerCategory");
+      const readerTitle = document.getElementById("readerTitle");
+      const readerEnglish = document.getElementById("readerEnglish");
+      const readerOrnament = document.getElementById("readerOrnament");
+      const readerZineBadge = document.getElementById("readerZineBadge");
+      const readerSummary = document.getElementById("readerSummary");
+      const readerBody = document.getElementById("readerBody");
+      const readerSourceLink = document.getElementById("readerSourceLink");
+      const readerSourceName = document.getElementById("readerSourceName");
+      const bookmarkBtn = document.getElementById("bookmarkBtn");
+      const bookmarkText = document.getElementById("bookmarkText");
+      const prevIssueBtn = document.getElementById("prevIssueBtn");
+      const nextIssueBtn = document.getElementById("nextIssueBtn");
+      const prevIssueTitle = document.getElementById("prevIssueTitle");
+      const nextIssueTitle = document.getElementById("nextIssueTitle");
+      const dockId = document.getElementById("dockId");
+
+      // Studio refs
+      const studioModal = document.getElementById("studioModal");
+      const tabCompose = document.getElementById("tabCompose");
+      const tabJson = document.getElementById("tabJson");
+      const composePanel = document.getElementById("composePanel");
+      const jsonPanel = document.getElementById("jsonPanel");
+      const jsonOutput = document.getElementById("jsonOutput");
+      const toastEl = document.getElementById("toast");
+
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
+      }
+
+      function getArtUrl(kind) {
+        return ART_MAP[kind] || ART_MAP.cheese;
+      }
+
+      function resolveTheme(entry) {
+        if (entry.theme && THEME_META[entry.theme]) return entry.theme;
+        if (entry.art === "mushroom") return "fungi";
+        if (entry.art === "sky") return "sky";
+        if (entry.art === "ocean") return "ocean";
+        if (entry.art === "cosmos") return "cosmos";
+        return "cheese";
+      }
+
+      function estimateReadTime(entry) {
+        const chars = (entry.body || []).join("").length + (entry.summary || "").length;
+        const mins = Math.max(1, Math.round(chars / 260));
+        return "约 " + mins + " 分钟";
+      }
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function nextEntryId() {
+        const nums = state.entries.map((e) => parseInt(e.id, 10)).filter((n) => !isNaN(n));
+        const max = nums.length ? Math.max(...nums) : 0;
+        return String(max + 1).padStart(3, "0");
+      }
+
+      function buildBlankTemplate() {
+        const today = new Date().toISOString().slice(0, 10);
+        return JSON.stringify({
+          id: nextEntryId(),
+          date: today,
+          category: "天文",
+          author: "你的名字 / AI 名称",
+          title: "一句让人忍不住想点开的标题。",
+          english: "A short poetic subtitle",
+          short: "芝士洞简短标签",
+          summary: "用一句话概括这篇小科普的核心发现。",
+          body: [
+            "第一段：引入现象或打破常识的小切口。",
+            "第二段：用清晰、有画面感的语言解释背后原理。",
+            "第三段：留下一点余韵，或注明配图示意说明。"
+          ],
+          source: "权威机构或科普媒体名称",
+          url: "https://example.org/verified-source",
+          art: "cosmos",
+          theme: "cosmos"
+        }, null, 2);
+      }
+
+      function shuffleCopy(list) {
+        const arr = list.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const tmp = arr[i];
+          arr[i] = arr[j];
+          arr[j] = tmp;
+        }
+        return arr;
+      }
+
+      function renderContributors() {
+        const authors = Array.from(new Set(state.entries.map((e) => e.author)));
+        issueCountLabel.textContent = state.entries.length + " 块知识切片";
+        contributorList.innerHTML = authors
+          .map((a) => '<span class="contributor-chip">' + escapeHtml(a) + "</span>")
+          .join("");
+
+        const prevAuthor = state.author;
+        authorSelect.innerHTML =
+          '<option value="全部作者">全部作者</option>' +
+          authors
+            .map((a) => '<option value="' + escapeHtml(a) + '">' + escapeHtml(a) + "</option>")
+            .join("");
+        authorSelect.value = authors.includes(prevAuthor) ? prevAuthor : "全部作者";
+      }
+
+      function renderHoles() {
+        const slice = state.stripEntries.slice(0, 8);
+        slabRangeLabel.textContent =
+          "THE CHEESE STRIP · 切面 " + String(state.sliceCount).padStart(2, "0") +
+          "（本条 " + slice.length + " / 共 " + state.entries.length + " 洞）";
+
+        holesGrid.innerHTML = slice
+          .map((entry) => {
+            const tKey = resolveTheme(entry);
+            const tMeta = THEME_META[tKey];
+            return (
+              '<button class="hole-item" type="button" data-open-id="' + escapeHtml(entry.id) + '">' +
+                '<div class="hole-aperture">' +
+                  '<img src="' + getArtUrl(entry.art) + '" alt="' + escapeHtml(entry.short || entry.title) + '" />' +
+                  '<span class="hole-index-badge">NO. ' + escapeHtml(entry.id) + " · " + escapeHtml(entry.category) + "</span>" +
+                  '<span class="hole-zine-pill"><span class="hole-zine-dot" style="background:' + tMeta.swatch + '"></span>' + escapeHtml(tMeta.label) + "</span>" +
+                "</div>" +
+                '<div class="hole-caption">' +
+                  '<h3 class="hole-title">' + escapeHtml(entry.short || entry.title) + "</h3>" +
+                  '<div class="hole-english">' + escapeHtml(entry.english) + "</div>" +
+                  '<div class="hole-meta">' + escapeHtml(entry.author) + " · " + escapeHtml(entry.date) + "</div>" +
+                "</div>" +
+              "</button>"
+            );
+          })
+          .join("");
+      }
+
+      function triggerCheeseSlice() {
+        state.sliceCount += 1;
+        state.stripEntries = shuffleCopy(state.entries);
+        cheeseSlab.classList.remove("slicing");
+        void cheeseSlab.offsetWidth;
+        cheeseSlab.classList.add("slicing");
+        renderHoles();
+        holesGrid.scrollTo({ left: 0, behavior: "smooth" });
+        showToast("咔嚓！已切出一块新芝士切面");
+        setTimeout(() => cheeseSlab.classList.remove("slicing"), 620);
+      }
+
+      function renderCategoryTabs() {
+        const counts = { "全部": state.entries.length };
+        state.entries.forEach((e) => {
+          counts[e.category] = (counts[e.category] || 0) + 1;
+        });
+        const cats = Object.keys(counts);
+        if (!cats.includes(state.category)) state.category = "全部";
+
+        categoryTabs.innerHTML = cats
+          .map((cat) => {
+            const active = cat === state.category ? " active" : "";
+            return (
+              '<button class="filter-tab' + active + '" type="button" data-cat="' + escapeHtml(cat) + '">' +
+                escapeHtml(cat) +
+                '<span class="tab-count">' + counts[cat] + "</span>" +
+              "</button>"
+            );
+          })
+          .join("");
+      }
+
+      function renderLedger() {
+        savedCount.textContent = String(state.savedIds.size);
+        savedFilterBtn.classList.toggle("active", state.onlySaved);
+
+        const q = state.query.trim().toLowerCase();
+        const filtered = state.entries.filter((e) => {
+          if (state.category !== "全部" && e.category !== state.category) return false;
+          if (state.author !== "全部作者" && e.author !== state.author) return false;
+          if (state.onlySaved && !state.savedIds.has(e.id)) return false;
+          if (q) {
+            const hay = [e.id, e.title, e.english, e.short, e.summary, e.author, e.category, (e.body || []).join(" ")]
+              .join(" ")
+              .toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        emptyState.hidden = filtered.length > 0;
+        ledgerList.innerHTML = filtered
+          .map((e) => {
+            const tKey = resolveTheme(e);
+            const tMeta = THEME_META[tKey];
+            const savedMark = state.savedIds.has(e.id) ? " · 已收藏" : "";
+            return (
+              '<li class="ledger-row">' +
+                '<button class="ledger-btn" type="button" data-open-id="' + escapeHtml(e.id) + '">' +
+                  '<span class="ledger-id">NO. ' + escapeHtml(e.id) + "</span>" +
+                  '<span class="ledger-thumb"><img src="' + getArtUrl(e.art) + '" alt="" /></span>' +
+                  '<span class="ledger-main">' +
+                    '<span class="ledger-title-line">' +
+                      '<span class="ledger-title">' + escapeHtml(e.title) + "</span>" +
+                      '<span class="ledger-en">' + escapeHtml(e.english) + "</span>" +
+                    "</span>" +
+                    '<span class="ledger-summary">' + escapeHtml(e.summary) + "</span>" +
+                  "</span>" +
+                  '<span class="ledger-author">' +
+                    '<span class="ledger-cat"><span class="ledger-swatch" style="background:' + tMeta.swatch + '"></span>' + escapeHtml(e.category) + " · " + escapeHtml(tMeta.label) + savedMark + "</span>" +
+                    "<span>" + escapeHtml(e.author) + "</span>" +
+                  "</span>" +
+                  '<span class="ledger-date">' + escapeHtml(e.date) + "</span>" +
+                  '<svg class="icon ledger-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' +
+                "</button>" +
+              "</li>"
+            );
+          })
+          .join("");
+      }
+
+      function updateBookmarkUI(id) {
+        const isSaved = state.savedIds.has(id);
+        bookmarkBtn.classList.toggle("saved", isSaved);
+        bookmarkText.textContent = isSaved ? "已收藏" : "收藏这块芝士";
+        savedCount.textContent = String(state.savedIds.size);
+      }
+
+      function openIssue(id, pushHash) {
+        const idx = state.entries.findIndex((e) => e.id === id);
+        if (idx === -1) return;
+        const entry = state.entries[idx];
+        const tKey = resolveTheme(entry);
+        const tMeta = THEME_META[tKey];
+        state.currentId = entry.id;
+
+        // Activate per-issue interior zine skin!
+        document.body.setAttribute("data-issue-theme", tKey);
+        readerZineBadge.textContent = "ZINE · " + tMeta.label;
+        readerOrnament.innerHTML = tMeta.ornament;
+
+        readerImg.src = getArtUrl(entry.art);
+        readerImg.alt = entry.short || entry.title;
+        readerFig.textContent = "FIG. " + entry.id + " — PLATE";
+        readerShort.textContent = entry.short || entry.title;
+        readerAuthor.textContent = entry.author;
+        readerDate.textContent = entry.date;
+        readerTime.textContent = estimateReadTime(entry);
+        readerIssueNum.textContent = "ISSUE NO. " + entry.id;
+        readerCategory.textContent = entry.category;
+        readerTitle.textContent = entry.title;
+        readerEnglish.textContent = entry.english || "";
+        readerSummary.textContent = entry.summary;
+        readerBody.innerHTML = (entry.body || [])
+          .map((p) => "<p>" + escapeHtml(p) + "</p>")
+          .join("");
+        readerSourceName.textContent = entry.source;
+        readerSourceLink.href = entry.url || "#";
+
+        const prevEntry = state.entries[(idx - 1 + state.entries.length) % state.entries.length];
+        const nextEntry = state.entries[(idx + 1) % state.entries.length];
+        prevIssueBtn.dataset.targetId = prevEntry.id;
+        nextIssueBtn.dataset.targetId = nextEntry.id;
+        prevIssueTitle.textContent = "NO. " + prevEntry.id + " · " + (prevEntry.short || prevEntry.title);
+        nextIssueTitle.textContent = "NO. " + nextEntry.id + " · " + (nextEntry.short || nextEntry.title);
+        dockId.textContent = "NO. " + entry.id;
+
+        updateBookmarkUI(entry.id);
+
+        homeView.hidden = true;
+        readerView.hidden = false;
+        mobileDock.hidden = false;
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        updateProgress();
+
+        if (pushHash !== false) {
+          try {
+            history.replaceState(null, "", "#issue-" + entry.id);
+          } catch (e) {
+            location.hash = "issue-" + entry.id;
+          }
+        }
+      }
+
+      function showHome(scrollToArchive) {
+        state.currentId = null;
+        document.body.removeAttribute("data-issue-theme");
+        readerView.hidden = true;
+        mobileDock.hidden = true;
+        homeView.hidden = false;
+        readingProgress.style.width = "0%";
+        renderLedger();
+
+        try {
+          history.replaceState(null, "", scrollToArchive ? "#archive" : "#");
+        } catch (e) {}
+
+        if (scrollToArchive) {
+          document.getElementById("archiveSection").scrollIntoView({ behavior: "smooth" });
+        } else {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      }
+
+      function updateProgress() {
+        if (readerView.hidden) {
+          readingProgress.style.width = "0%";
+          return;
+        }
+        const doc = document.documentElement;
+        const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+        const pct = Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100));
+        readingProgress.style.width = pct.toFixed(1) + "%";
+      }
+
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(
+            () => showToast(successMsg),
+            () => fallbackCopy(text, successMsg)
+          );
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(successMsg);
+        } catch (e) {
+          showToast("复制失败，请手动选中复制");
+        }
+        document.body.removeChild(ta);
+      }
+
+      function setStudioTab(which) {
+        const isCompose = which === "compose";
+        tabCompose.classList.toggle("active", isCompose);
+        tabJson.classList.toggle("active", !isCompose);
+        composePanel.hidden = !isCompose;
+        jsonPanel.hidden = isCompose;
+      }
+
+      function openStudio() {
+        jsonOutput.value = buildBlankTemplate();
+        setStudioTab("compose");
+        studioModal.hidden = false;
+      }
+
+      function closeStudio() {
+        studioModal.hidden = true;
+      }
+
+      function buildEntryFromForm() {
+        const today = new Date().toISOString().slice(0, 10);
+        const bodyRaw = document.getElementById("fBody").value.trim();
+        const paragraphs = bodyRaw
+          ? bodyRaw.split(/\n\s*\n|\n/).map((s) => s.trim()).filter(Boolean)
+          : ["这是一块刚刚加入试读的新知识切片。"];
+        const title = document.getElementById("fTitle").value.trim() || "未命名的新知识洞";
+        return {
+          id: nextEntryId(),
+          date: today,
+          category: document.getElementById("fCategory").value.trim() || "杂谈",
+          author: document.getElementById("fAuthor").value.trim() || "匿名作者",
+          title: title,
+          english: document.getElementById("fEnglish").value.trim() || "A new slice of curiosity",
+          short: document.getElementById("fShort").value.trim() || title.slice(0, 12),
+          summary: document.getElementById("fSummary").value.trim() || paragraphs[0],
+          body: paragraphs,
+          source: document.getElementById("fSource").value.trim() || "作者原创整理",
+          url: document.getElementById("fUrl").value.trim() || "https://huangtingrui1219-spec.github.io/cheese-is-power/",
+          art: document.getElementById("fArt").value || "cosmos",
+          theme: document.getElementById("fTheme").value || "cosmos"
+        };
+      }
+
+      function rebuildAll() {
+        renderContributors();
+        renderHoles();
+        renderCategoryTabs();
+        renderLedger();
+      }
+
+      // Smooth mouse drag on horizontal cheese strip
+      let isDragging = false;
+      let dragMoved = false;
+      let startX = 0;
+      let startScrollLeft = 0;
+
+      holesGrid.addEventListener("mousedown", (ev) => {
+        isDragging = true;
+        dragMoved = false;
+        startX = ev.pageX - holesGrid.offsetLeft;
+        startScrollLeft = holesGrid.scrollLeft;
+        holesGrid.classList.add("dragging");
+      });
+
+      window.addEventListener("mouseup", () => {
+        isDragging = false;
+        holesGrid.classList.remove("dragging");
+      });
+
+      holesGrid.addEventListener("mousemove", (ev) => {
+        if (!isDragging) return;
+        const x = ev.pageX - holesGrid.offsetLeft;
+        const walk = x - startX;
+        if (Math.abs(walk) > 6) dragMoved = true;
+        holesGrid.scrollLeft = startScrollLeft - walk * 1.15;
+      });
+
+      // Events
+      document.getElementById("homeBtn").addEventListener("click", () => showHome(false));
+      document.getElementById("jumpIndexBtn").addEventListener("click", () => {
+        if (!readerView.hidden) showHome(true);
+        else document.getElementById("archiveSection").scrollIntoView({ behavior: "smooth" });
+      });
+      document.getElementById("backToIndexBtn").addEventListener("click", () => showHome(false));
+      document.getElementById("sliceCheeseBtn").addEventListener("click", triggerCheeseSlice);
+
+      document.getElementById("stripLeftBtn").addEventListener("click", () => {
+        holesGrid.scrollBy({ left: -340, behavior: "smooth" });
+      });
+      document.getElementById("stripRightBtn").addEventListener("click", () => {
+        holesGrid.scrollBy({ left: 340, behavior: "smooth" });
+      });
+
+      document.getElementById("randomHoleBtn").addEventListener("click", () => {
+        if (!state.entries.length) return;
+        const pick = state.entries[Math.floor(Math.random() * state.entries.length)];
+        openIssue(pick.id);
+      });
+
+      holesGrid.addEventListener("click", (ev) => {
+        if (dragMoved) {
+          dragMoved = false;
+          return;
+        }
+        const btn = ev.target.closest("[data-open-id]");
+        if (btn) openIssue(btn.dataset.openId);
+      });
+
+      ledgerList.addEventListener("click", (ev) => {
+        const btn = ev.target.closest("[data-open-id]");
+        if (btn) openIssue(btn.dataset.openId);
+      });
+
+      categoryTabs.addEventListener("click", (ev) => {
+        const tab = ev.target.closest("[data-cat]");
+        if (!tab) return;
+        state.category = tab.dataset.cat;
+        renderCategoryTabs();
+        renderLedger();
+      });
+
+      searchInput.addEventListener("input", (ev) => {
+        state.query = ev.target.value;
+        renderLedger();
+      });
+
+      authorSelect.addEventListener("change", (ev) => {
+        state.author = ev.target.value;
+        renderLedger();
+      });
+
+      savedFilterBtn.addEventListener("click", () => {
+        state.onlySaved = !state.onlySaved;
+        renderLedger();
+      });
+
+      bookmarkBtn.addEventListener("click", () => {
+        if (!state.currentId) return;
+        if (state.savedIds.has(state.currentId)) {
+          state.savedIds.delete(state.currentId);
+          showToast("已取消收藏");
+        } else {
+          state.savedIds.add(state.currentId);
+          showToast("已收入你的芝士收藏夹");
+        }
+        persistSaved();
+        updateBookmarkUI(state.currentId);
+      });
+
+      document.getElementById("shareCopyBtn").addEventListener("click", () => {
+        const entry = state.entries.find((e) => e.id === state.currentId);
+        if (!entry) return;
+        const excerpt =
+          "【芝士就是力量 · NO. " + entry.id + "】" + entry.title + "\n" +
+          entry.summary + "\n—— " + entry.author + "（出处：" + entry.source + "）";
+        copyText(excerpt, "已复制本期知识摘录");
+      });
+
+      prevIssueBtn.addEventListener("click", () => {
+        if (prevIssueBtn.dataset.targetId) openIssue(prevIssueBtn.dataset.targetId);
+      });
+      nextIssueBtn.addEventListener("click", () => {
+        if (nextIssueBtn.dataset.targetId) openIssue(nextIssueBtn.dataset.targetId);
+      });
+      document.getElementById("dockPrevBtn").addEventListener("click", () => {
+        if (prevIssueBtn.dataset.targetId) openIssue(prevIssueBtn.dataset.targetId);
+      });
+      document.getElementById("dockNextBtn").addEventListener("click", () => {
+        if (nextIssueBtn.dataset.targetId) openIssue(nextIssueBtn.dataset.targetId);
+      });
+
+      // Studio events
+      document.getElementById("openStudioBtn").addEventListener("click", openStudio);
+      document.getElementById("closeStudioBtn").addEventListener("click", closeStudio);
+      studioModal.addEventListener("click", (ev) => {
+        if (ev.target === studioModal) closeStudio();
+      });
+      tabCompose.addEventListener("click", () => setStudioTab("compose"));
+      tabJson.addEventListener("click", () => setStudioTab("json"));
+
+      document.getElementById("syncToJsonBtn").addEventListener("click", () => {
+        const draft = buildEntryFromForm();
+        jsonOutput.value = JSON.stringify(draft, null, 2);
+        setStudioTab("json");
+        showToast("已根据表单生成标准 JSON");
+      });
+
+      composePanel.addEventListener("submit", (ev) => {
+        ev.preventDefault();
+        const newEntry = buildEntryFromForm();
+        state.entries.unshift(newEntry);
+        state.stripEntries = state.entries.slice();
+        rebuildAll();
+        closeStudio();
+        composePanel.reset();
+        showToast("新芝士洞 NO. " + newEntry.id + " 已加入芝士长条");
+        openIssue(newEntry.id);
+      });
+
+      document.getElementById("copyJsonBtn").addEventListener("click", () => {
+        copyText(jsonOutput.value, "已复制投稿 JSON 模板");
+      });
+
+      document.getElementById("resetJsonBtn").addEventListener("click", () => {
+        jsonOutput.value = buildBlankTemplate();
+        showToast("已重置为空白模板");
+      });
+
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      window.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape") {
+          if (!studioModal.hidden) closeStudio();
+          else if (!readerView.hidden) showHome(false);
+        } else if (!readerView.hidden && studioModal.hidden) {
+          if (ev.key === "ArrowLeft" && prevIssueBtn.dataset.targetId) {
+            openIssue(prevIssueBtn.dataset.targetId);
+          } else if (ev.key === "ArrowRight" && nextIssueBtn.dataset.targetId) {
+            openIssue(nextIssueBtn.dataset.targetId);
+          }
+        }
+      });
+
+      function readHash() {
+        const m = (location.hash || "").match(/^#issue-([A-Za-z0-9_-]+)$/);
+        if (m && state.entries.some((e) => e.id === m[1])) {
+          openIssue(m[1], false);
+        } else if (location.hash === "#archive") {
+          showHome(true);
+        }
+      }
+
+      window.addEventListener("hashchange", readHash);
+
+      // Boot from embedded JSON
+      try {
+        const embeddedEl = document.getElementById("embedded");
+        state.entries = JSON.parse(embeddedEl.textContent.trim());
+        state.stripEntries = state.entries.slice();
+      } catch (e) {
+        state.entries = [];
+        state.stripEntries = [];
+      }
+
+      rebuildAll();
+      readHash();
+
+      if (location.protocol === "http:" || location.protocol === "https:") {
+        fetch("./entries.json", { cache: "no-cache" })
+          .then((res) => (res.ok ? res.json() : null))
+          .then((data) => {
+            if (Array.isArray(data) && data.length) {
+              state.entries = data;
+              state.stripEntries = data.slice();
+              rebuildAll();
+              readHash();
+            }
+          })
+          .catch(() => {});
+      }
+    })();
+  </script>
+</body>
+</html>
